@@ -1,0 +1,310 @@
+{% extends "website/base.html" %}
+{% load static %}
+{% load i18n %}
+
+{% block title %}{% trans "About | Bakhromov Group" %}{% endblock %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="{% static 'website/css/about.css' %}">
+{% endblock %}
+
+{% block content %}
+
+<!-- HERO (NAVY) -->
+<section class="about-hero dark">
+  <div class="container about-hero-inner">
+
+    <div class="about-hero-left">
+      <p class="eyebrow">{% trans "ABOUT BAKHROMOV GROUP" %}</p>
+
+      <h1 class="about-title title-underline">
+        {% trans "Full digital service for businesses in Uzbekistan" %}
+      </h1>
+
+      <p class="about-sub">
+        {% trans "We deliver complete solutions: websites, Telegram bots, business apps, e-commerce setup (Uzum / Yandex), social media management, and accounting support — with clear communication and responsibility." %}
+      </p>
+
+      <div class="about-actions">
+        <a class="btn-primary" href="{% url 'contact' %}">{% trans "Book a free consultation" %}</a>
+        <a class="btn-outline" href="{% url 'services' %}">{% trans "View services" %}</a>
+      </div>
+    </div>
+
+    <div class="about-hero-right">
+      <div class="glass-card">
+        <p class="glass-pill">{% trans "OUR MISSION" %}</p>
+        <h3 class="glass-title title-underline">{% trans "Build trust, growth, and automation" %}</h3>
+        <p class="glass-text">
+          {% trans "We help business owners look premium online, sell more, and run faster with reliable systems, clear branding, and smart operations." %}
+        </p>
+
+        <ul class="glass-list">
+          <li>{% trans "Premium design + modern UI" %}</li>
+          <li>{% trans "Django development + admin control" %}</li>
+          <li>{% trans "Strong content + clear strategy" %}</li>
+          <li>{% trans "Support and long-term partnership" %}</li>
+        </ul>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- HOW OUR SERVICE WORKS (GRAY) -->
+<section class="section gray about-model">
+  <div class="container">
+
+    <h2 class="section-title title-underline">{% trans "How our service works" %}</h2>
+    <p class="section-sub">
+      {% trans "We are organized like a real group: each direction has its own specialist — so your business gets complete support, not just one person doing everything." %}
+    </p>
+
+    <div class="model-grid">
+      <div class="model-block">
+        <h3 class="title-underline">{% trans "One team, multiple directions" %}</h3>
+        <p>
+          {% trans "Many businesses need more than a website. They also need content, sales channels, automation, and documentation. We combine those services under one roof." %}
+        </p>
+
+        <ul class="model-list">
+          <li><strong>{% trans "Development:" %}</strong> {% trans "website + admin system + deployment" %}</li>
+          <li><strong>{% trans "SMM:" %}</strong> {% trans "content plan + design + posting + growth" %}</li>
+          <li><strong>{% trans "Accounting:" %}</strong> {% trans "documentation + structured business support" %}</li>
+        </ul>
+
+      </div>
+
+      <div class="model-block">
+        <h3 class="title-underline">{% trans "You negotiate once" %}</h3>
+        <p>
+          {% trans "You don't need to search separate freelancers. You talk to one group, we build a clear plan, and the right specialist works on your task." %}
+        </p>
+
+        <div class="model-highlights">
+          <div class="highlight">
+            <span class="highlight-title title-underline">{% trans "Clear responsibility" %}</span>
+            <span class="highlight-text">{% trans "Each service has a responsible person." %}</span>
+          </div>
+          <div class="highlight">
+            <span class="highlight-title title-underline">{% trans "Real content" %}</span>
+            <span class="highlight-text">{% trans "Photo & video creation supports your SMM." %}</span>
+          </div>
+          <div class="highlight">
+            <span class="highlight-title title-underline">{% trans "Future-ready" %}</span>
+            <span class="highlight-text">{% trans "We build systems that can grow with your business." %}</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- TEAM COLLABORATION ANIMATION -->
+    <div class="about-visual">
+      <lottie-player 
+        src="{% static 'website/animations/team-collaboration.json' %}" 
+        background="transparent" 
+        speed="1" 
+        style="width: 100%; max-width: 600px; height: 400px; margin: 0 auto; object-fit: contain;" 
+        loop 
+        autoplay>
+      </lottie-player>
+    </div>
+
+  </div>
+</section>
+
+<!-- TEAMS (NAVY) -->
+<section class="section dark about-navy" id="teams">
+  <div class="container">
+    <h2 class="section-title title-underline">{% trans "Our teams" %}</h2>
+    <p class="section-sub about-sub-light">
+      {% trans "Three main directions — enough to cover business needs professionally." %}
+    </p>
+
+    <div class="teams-grid teams-3">
+      <div class="glass-mini">
+        <p class="mini-pill">{% trans "DEVELOPMENT" %}</p>
+        <p>
+          {% trans "Django websites, admin panels, automation tools, and business apps — built with clean structure and reliable deployment." %}
+        </p>
+        <a class="mini-btn" href="{% url 'blog' %}#development">{% trans "See the team" %}</a>
+      </div>
+
+      <div class="glass-mini">
+        <p class="mini-pill">{% trans "SMM" %}</p>
+        <p>
+          {% trans "Instagram / Telegram / LinkedIn: content plan, post designs, captions, publishing, and growth strategy — supported by real photo & video." %}
+        </p>
+        <a class="mini-btn" href="{% url 'blog' %}#smm">{% trans "See the team" %}</a>
+      </div>
+
+      <div class="glass-mini">
+        <p class="mini-pill">{% trans "ACCOUNTING" %}</p>
+        <p>
+          {% trans "Documentation setup and accounting support for businesses that want structure, clarity, and professional control." %}
+        </p>
+        <a class="mini-btn" href="{% url 'blog' %}#accounting">{% trans "See the team" %}</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS (GRAY) -->
+<section class="section gray" id="process">
+  <div class="container">
+    <h2 class="section-title title-underline">{% trans "How we work" %}</h2>
+    <p class="section-sub">
+      {% trans "Simple and professional — you always know what's happening and what's next." %}
+    </p>
+
+    <div class="steps-grid">
+      <div class="card step-card">
+        <div class="step-num">01</div>
+        <h3 class="title-underline">{% trans "Discovery" %}</h3>
+        <p>{% trans "We clarify your goal, audience, and what success looks like." %}</p>
+
+        <details class="step-details">
+          <summary class="step-btn">{% trans "How we do it" %}</summary>
+          <div class="step-more">
+            <ul>
+              <li>{% trans "Short interview: business goal + competitors" %}</li>
+              <li>{% trans "We define target audience + main offer" %}</li>
+              <li>{% trans "We collect content: logo, photos, texts (or we create them)" %}</li>
+            </ul>
+          </div>
+        </details>
+      </div>
+
+      <div class="card step-card">
+        <div class="step-num">02</div>
+        <h3 class="title-underline">{% trans "Plan" %}</h3>
+        <p>{% trans "We propose structure, timeline, and a clear plan you can approve." %}</p>
+
+        <details class="step-details">
+          <summary class="step-btn">{% trans "How we do it" %}</summary>
+          <div class="step-more">
+            <ul>
+              <li>{% trans "Site map / content plan" %}</li>
+              <li>{% trans "Design direction + colors + layout decisions" %}</li>
+              <li>{% trans "Task breakdown + timeline + responsibilities" %}</li>
+            </ul>
+          </div>
+        </details>
+      </div>
+
+      <div class="card step-card">
+        <div class="step-num">03</div>
+        <h3 class="title-underline">{% trans "Build" %}</h3>
+        <p>{% trans "Design + development with updates. You review and we improve fast." %}</p>
+
+        <details class="step-details">
+          <summary class="step-btn">{% trans "How we do it" %}</summary>
+          <div class="step-more">
+            <ul>
+              <li>{% trans "Frontend UI + responsive design" %}</li>
+              <li>{% trans "Backend (Django) + admin control" %}</li>
+              <li>{% trans "Weekly updates and revisions" %}</li>
+            </ul>
+          </div>
+        </details>
+      </div>
+
+      <div class="card step-card">
+        <div class="step-num">04</div>
+        <h3 class="title-underline">{% trans "Launch & support" %}</h3>
+        <p>{% trans "We deploy, test, and support changes so your business keeps growing." %}</p>
+
+        <details class="step-details">
+          <summary class="step-btn">{% trans "How we do it" %}</summary>
+          <div class="step-more">
+            <ul>
+              <li>{% trans "Deployment + SSL + speed checks" %}</li>
+              <li>{% trans "Testing on phone / tablet / PC" %}</li>
+              <li>{% trans "Support plan: edits, improvements, growth" %}</li>
+            </ul>
+          </div>
+        </details>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- OUR PROMISE (NAVY) -->
+<section class="section dark about-navy">
+  <div class="container">
+    <h2 class="section-title title-underline">{% trans "Our promise" %}</h2>
+    <p class="section-sub about-sub-light">
+      {% trans "We focus on trust — that's why we work with clear communication and real responsibility." %}
+    </p>
+
+    <div class="promise-grid">
+      <div class="glass-mini">
+        <h3 class="title-underline">{% trans "Clear communication" %}</h3>
+        <p>{% trans "Transparent updates, clear deadlines, quick responses." %}</p>
+      </div>
+
+      <div class="glass-mini">
+        <h3 class="title-underline">{% trans "Premium design" %}</h3>
+        <p>{% trans "Modern style that makes your brand look strong and trustworthy." %}</p>
+      </div>
+
+      <div class="glass-mini">
+        <h3 class="title-underline">{% trans "Admin-friendly control" %}</h3>
+        <p>{% trans "You can manage content from admin instead of editing code." %}</p>
+      </div>
+
+      <div class="glass-mini">
+        <h3 class="title-underline">{% trans "Long-term support" %}</h3>
+        <p>{% trans "After launch we help with edits, improvements, and growth." %}</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- OUR PRINCIPLES (GRAY) -->
+<section class="section gray">
+  <div class="container">
+    <h2 class="section-title title-underline">{% trans "Our principles" %}</h2>
+    <p class="section-sub">
+      {% trans "What clients usually appreciate most when working with us." %}
+    </p>
+
+    <div class="principles">
+      <div class="principle">
+        <h3 class="title-underline">{% trans "Professional structure" %}</h3>
+        <p>{% trans "We build systems that are easy to manage and easy to grow." %}</p>
+      </div>
+
+      <div class="principle">
+        <h3 class="title-underline">{% trans "Real results" %}</h3>
+        <p>{% trans "Not only \"beautiful\". We focus on trust, speed, and business impact." %}</p>
+      </div>
+
+      <div class="principle">
+        <h3 class="title-underline">{% trans "One partner" %}</h3>
+        <p>{% trans "Web + SMM + accounting support — one group, one plan, one responsibility." %}</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA (NAVY) -->
+<section class="section dark about-navy">
+  <div class="container">
+    <div class="cta-navy">
+      <div class="cta-navy-left">
+        <h2 class="title-underline">{% trans "Let's work together" %}</h2>
+        <p class="about-sub-light">
+          {% trans "Tell us what you need — and we'll respond with a clear plan and next steps." %}
+        </p>
+      </div>
+
+      <div class="cta-navy-right">
+        <a class="btn-primary" href="{% url 'contact' %}">{% trans "Contact us" %}</a>
+        <a class="btn-outline" href="{% url 'services' %}">{% trans "Explore services" %}</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+{% endblock %}

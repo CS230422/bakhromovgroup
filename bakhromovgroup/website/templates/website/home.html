@@ -1,0 +1,285 @@
+{% extends 'website/base.html' %}
+{% load static %}
+{% load i18n %}
+
+{% block title %}{% trans "Bakhromov Group — Digital Solutions in Uzbekistan" %}{% endblock %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="{% static 'website/css/home.css' %}">
+{% endblock %}
+
+{% block content %}
+
+<!-- HERO SECTION -->
+<section class="hero">
+    <div class="container hero-inner">
+
+        <div class="hero-left">
+            <h1 class="hero-title title-underline">{% trans "We Build Your Digital Future" %}</h1>
+
+            <p class="hero-subtitle">
+                {% trans "Websites, social media, and e-commerce solutions for modern businesses in Uzbekistan." %}
+            </p>
+
+            <div class="hero-actions">
+                <a href="{% url 'contact' %}" class="btn-primary">{% trans "Book a free consultation" %}</a>
+                <a href="{% url 'services' %}" class="btn-outline">{% trans "View services" %}</a>
+            </div>
+
+            <p class="hero-tagline">
+                {% trans "From idea to launch – we create clean, modern and result-driven digital products." %}
+            </p>
+        </div>
+
+        <div class="hero-card">
+            <div class="card-pill">{% trans "What we do" %}</div>
+            <div class="card-title">{% trans "Complete Digital Services" %}</div>
+            <p class="card-text">
+                {% trans "We help companies launch modern websites, manage Instagram and Telegram, and sell on Uzum and Yandex Market with full technical support." %}
+            </p>
+
+            <ul class="card-text hero-list">
+                <li>{% trans "Website development" %}</li>
+                <li>{% trans "Social media management" %}</li>
+                <li>{% trans "Marketplace setup (Uzum / Yandex)" %}</li>
+                <li>{% trans "Branding and visual identity" %}</li>
+            </ul>
+        </div>
+
+    </div>
+</section>
+
+<!-- SERVICES PREVIEW SECTION -->
+<section class="section light">
+    <div class="container">
+        <h2 class="section-title title-underline">{% trans "Complete Digital Services in One Place" %}</h2>
+        <p class="section-sub">
+            {% trans "We provide end-to-end digital solutions so you can focus on your business while we handle technology and design." %}
+        </p>
+
+        <div class="grid-3">
+            <!-- 1. Website Development -->
+            <article class="card">
+                <div class="card-media">
+                    <lottie-player 
+                        src="{% static 'website/animations/service-websites.json' %}" 
+                        background="transparent" 
+                        speed="1" 
+                        style="width: 100%; height: 305px; object-fit: contain;"
+                        loop
+                        autoplay>
+                    </lottie-player>
+                </div>
+
+                <h3 class="card-title title-underline">{% trans "Website Development" %}</h3>
+                <p class="card-text">
+                    {% trans "Fast, modern websites for business — landing pages, corporate sites, online shops." %}
+                </p>
+                <a href="{% url 'service_websites' %}" class="card-link">
+                    {% trans "Learn more" %} <span class="card-link-arrow">→</span>
+                </a>
+            </article>
+
+            <!-- 2. Social Media Management -->
+            <article class="card">
+                <div class="card-media">
+                    <lottie-player
+                        src="{% static 'website/animations/service-smm.json' %}"
+                        background="transparent"
+                        speed="1"
+                        style="width: 100%; height: 305px; object-fit: contain; transform: scale(1.1);"
+                        loop
+                        autoplay>
+                    </lottie-player>
+                </div>
+
+                <h3 class="card-title title-underline">{% trans "Social Media Management" %}</h3>
+                <p class="card-text">
+                    {% trans "Content planning, design templates, and monthly account growth strategies." %}
+                </p>
+                <a href="{% url 'service_smm' %}" class="card-link">
+                    {% trans "Learn more" %} <span class="card-link-arrow">→</span>
+                </a>
+            </article>
+
+            <!-- 3. E-commerce -->
+            <article class="card">
+                <div class="card-media">
+                    <lottie-player
+                        src="{% static 'website/animations/service-ecommerce.json' %}"
+                        background="transparent"
+                        speed="1"
+                        style="width: 100%; height: 280px; object-fit: contain;"
+                        loop
+                        autoplay>
+                    </lottie-player>
+                </div>
+
+                <h3 class="card-title title-underline">{% trans "E-commerce" %}</h3>
+                <p class="card-text">
+                    {% trans "Seller account(Uzum & Yandex Market) setup, product uploads, descriptions, and advertising management." %}
+                </p>
+                <a href="{% url 'service_ecommerce' %}" class="card-link">
+                    {% trans "Learn more" %} <span class="card-link-arrow">→</span>
+                </a>
+            </article>
+
+            <!-- 4. Business Apps & Tools -->
+            <article class="card">
+                <div class="card-media">
+                    <lottie-player
+                        src="{% static 'website/animations/service-apps.json' %}"
+                        background="transparent"
+                        speed="1"
+                        style="width: 100%; height: 305px; object-fit: contain; transform: scale(1.15);"
+                        loop
+                        autoplay>
+                    </lottie-player>
+                </div>
+
+                <h3 class="card-title title-underline">{% trans "Business Apps & Tools" %}</h3>
+                <p class="card-text">
+                    {% trans "Custom web and mobile applications to automate workflows, dashboards, and internal tools" %}
+                </p>
+                <a href="{% url 'service_apps' %}" class="card-link">
+                    {% trans "Learn more" %} <span class="card-link-arrow">→</span>
+                </a>
+            </article>
+
+            <!-- 5. Telegram Bots & Automation -->
+            <article class="card">
+                <div class="card-media">
+                    <lottie-player
+                        src="{% static 'website/animations/service-bots.json' %}"
+                        background="transparent"
+                        speed="1"
+                        style="width: 100%; height: 280px; object-fit: contain; transform: scale(1.2);"
+                        loop
+                        autoplay>
+                    </lottie-player>
+                </div>
+
+                <h3 class="card-title title-underline">{% trans "Automation & Chat Bots" %}</h3>
+                <p class="card-text">
+                    {% trans "Smart Telegram bots for businesses: automation, orders, CRM integration, support systems, and interactive tools for customers." %}
+                </p>
+                <a href="{% url 'service_tg_bots' %}" class="card-link">
+                    {% trans "Learn more" %} <span class="card-link-arrow">→</span>
+                </a>
+            </article>
+
+            <!-- 6. Business Accounting Services -->
+            <article class="card">
+                <div class="card-media">
+                    <lottie-player
+                        src="{% static 'website/animations/service-accounting.json' %}"
+                        background="transparent"
+                        speed="1"
+                        style="width: 100%; height: 305px; object-fit: contain; transform: scale(1.15);"
+                        loop 
+                        autoplay>
+                    </lottie-player>
+                </div>
+
+                <h3 class="card-title title-underline">{% trans "Business Accounting Services" %}</h3>
+                <p class="card-text">
+                    {% trans "Bookkeeping, expense tracking, monthly financial reports, tax documentation, and full financial management support." %}
+                </p>
+                <a href="{% url 'service_accounting' %}" class="card-link">
+                    {% trans "Learn more" %} <span class="card-link-arrow">→</span>
+                </a>
+            </article>
+
+        </div>
+    </div>
+</section>
+
+<!-- WHY CHOOSE US -->
+<section class="section why">
+    <div class="container">
+        <h2 class="section-title title-underline">{% trans "Why Choose Bakhromov Group?" %}</h2>
+        <p class="section-sub">
+            {% trans "We combine modern design, fast development and marketplace expertise to help your business grow." %}
+        </p>
+
+        <div class="why-grid">
+            <article class="why-card">
+                <h3 class="title-underline">{% trans "Premium design" %}</h3>
+                <p>{% trans "Clean, modern and mobile-friendly interfaces so your brand looks strong and trustworthy." %}</p>
+            </article>
+
+            <article class="why-card">
+                <h3 class="title-underline">{% trans "Fast development" %}</h3>
+                <p>{% trans "We build websites on Django with clear structure, ready for future growth and integrations." %}</p>
+            </article>
+
+            <article class="why-card">
+                <h3 class="title-underline">{% trans "Marketplace expertise" %}</h3>
+                <p>{% trans "Experience with Uzum & Yandex Market: account setup, product upload, titles and media." %}</p>
+            </article>
+
+            <article class="why-card">
+                <h3 class="title-underline">{% trans "Clear communication" %}</h3>
+                <p>{% trans "Transparent pricing, regular updates and support in Russian, Uzbek and English." %}</p>
+            </article>
+        </div>
+    </div>
+</section>
+
+<!-- PORTFOLIO BY SERVICE CATEGORY -->
+<section class="section brands">
+    <div class="container">
+        <h2 class="section-title title-underline">{% trans "Where Our Work Lives" %}</h2>
+        <p class="section-sub">
+            {% trans "Real projects we've built for our clients." %}
+        </p>
+
+        {% if brand_groups %}
+        <div class="brand-groups">
+            {% for group in brand_groups %}
+            <div class="brand-group">
+                <div class="brand-group-header">
+                    <h3 class="brand-group-title title-underline">{{ group.label }}</h3>
+                    <span class="brand-group-meta">
+                        {{ group.items|length }} {% trans "project" %}{{ group.items|pluralize }}
+                    </span>
+                </div>
+
+                <div class="brand-row">
+                    {% for brand in group.items %}
+                    <a href="{{ brand.website_url }}" class="brand-badge"
+                       target="_blank" rel="noopener">
+                        {% if brand.logo %}
+                        <img src="{{ brand.logo.url }}" alt="{{ brand.name }}">
+                        {% endif %}
+                    </a>
+                    {% endfor %}
+                </div>
+            </div>
+            {% endfor %}
+        </div>
+        {% else %}
+        <p class="brand-empty">
+            {% trans "We are currently working on our first public projects. Contact us and your brand can be one of the first featured here." %}
+        </p>
+        {% endif %}
+    </div>
+</section>
+
+<!-- CALL TO ACTION -->
+<section class="section cta">
+    <div class="container cta-inner">
+        <div class="cta-text">
+            <h2 class="cta-title title-underline">{% trans "Let's Work Together" %}</h2>
+            <p class="cta-sub">
+                {% trans "Tell us about your website, app, marketplace or automation idea – we'll come back with a clear plan and next steps." %}
+            </p>
+        </div>
+
+        <div class="hero-actions">
+            <a href="{% url 'contact' %}" class="btn-primary">{% trans "Book a free consultation" %}</a>
+        </div>
+    </div>
+</section>
+
+{% endblock %}

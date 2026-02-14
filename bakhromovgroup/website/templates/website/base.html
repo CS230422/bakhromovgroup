@@ -1,0 +1,133 @@
+{% load static %}
+{% load i18n %}
+<!DOCTYPE html>
+<html lang="{{ LANGUAGE_CODE }}">
+<head>
+    <meta charset="UTF-8">
+    <title>{% block title %}Bakhromov Group{% endblock %}</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Global styles -->
+    <link rel="stylesheet" href="{% static 'website/css/base.css' %}">
+
+    <!-- Page-specific CSS -->
+    {% block extra_css %}{% endblock %}
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="site-header">
+    <div class="container header-inner">
+        <a href="{% url 'home' %}" class="logo-only">
+            <img src="{% static 'website/img/logo-header.png' %}" alt="Bakhromov Group" class="logo-img">
+        </a>
+
+        <nav class="nav-links">
+            <a href="{% url 'home' %}" class="{% if request.path == '/' %}active{% endif %}">{% trans "Home" %}</a>
+            <a href="{% url 'about' %}" class="{% if request.path == '/about/' %}active{% endif %}">{% trans "About" %}</a>
+            <a href="{% url 'services' %}" class="{% if request.path|slice:':10' == '/services/' %}active{% endif %}">{% trans "Services" %}</a>
+            <a href="{% url 'portfolio' %}" class="{% if request.path == '/portfolio/' %}active{% endif %}">{% trans "Portfolio" %}</a>
+            <a href="{% url 'blog' %}" class="{% if request.path == '/blog/' %}active{% endif %}">{% trans "Blog" %}</a>
+            <a href="{% url 'contact' %}" class="{% if request.path == '/contact/' %}active{% endif %}">{% trans "Contact" %}</a>
+            
+            <!-- Language Switcher -->
+	    <form action="{% url 'change_language' %}" method="post" class="language-switcher">
+    		{% csrf_token %}
+    		<input name="next" type="hidden" value="{{ request.get_full_path }}">
+    		<button type="submit" name="language" value="uz" class="lang-btn {% if LANGUAGE_CODE == 'uz' %}active-lang{% endif %}">UZ</button>
+    		<button type="submit" name="language" value="ru" class="lang-btn {% if LANGUAGE_CODE == 'ru' %}active-lang{% endif %}">RU</button>
+    		<button type="submit" name="language" value="en" class="lang-btn {% if LANGUAGE_CODE == 'en' %}active-lang{% endif %}">EN</button>
+	    </form>
+        </nav>
+
+        <!-- Mobile hamburger -->
+        <button class="nav-toggle" id="navToggle" aria-label="{% trans 'Toggle navigation' %}">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </div>
+</header>
+
+<!-- MAIN CONTENT -->
+<main>
+    {% block content %}{% endblock %}
+</main>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+    <div class="container">
+        <div class="footer-top">
+            <!-- LEFT COLUMN -->
+            <div>
+                <div class="footer-column-title">Bakhromov Group</div>
+                <div>{% trans "Digital solutions for businesses in Uzbekistan." %}</div>
+            </div>
+
+            <!-- MIDDLE COLUMN: SOCIAL MEDIA -->
+            <div>
+                <div class="footer-column-title">{% trans "Social media" %}</div>
+                <div class="footer-social">
+                    <a href="https://instagram.com/bakhromov_group" target="_blank" rel="noopener" class="social-icon">
+                        <img src="{% static 'website/icons/instagram.png' %}" alt="Instagram">
+                    </a>
+                    <a href="https://t.me/yourchannel" target="_blank" rel="noopener" class="social-icon">
+                        <img src="{% static 'website/icons/telegram.png' %}" alt="Telegram">
+                    </a>
+                    <a href="https://linkedin.com/in/yourprofile" target="_blank" rel="noopener" class="social-icon">
+                        <img src="{% static 'website/icons/linkedin.png' %}" alt="LinkedIn">
+                    </a>
+                </div>
+            </div>
+
+            <!-- RIGHT COLUMN: CONTACT -->
+            <div>
+                <div class="footer-column-title">{% trans "Contact" %}</div>
+                <div class="footer-links">
+                    <span>{% trans "Phone" %}: +998 90 671 12 20</span>
+                    <span>{% trans "Email" %}: info@bakhromovgroup.uz</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <span>© {% now "Y" %} Bakhromov Group. {% trans "All rights reserved. Made in Uzbekistan" %}</span>
+
+            <!-- Sitemap trigger -->
+            <button type="button" class="footer-sitemap-button" id="sitemapToggle">
+                {% trans "Sitemap" %}
+            </button>
+        </div>
+    </div>
+</footer>
+
+<!-- SITEMAP PANEL -->
+<div class="sitemap-panel" id="sitemapPanel">
+    <div class="sitemap-inner">
+        <div class="sitemap-header">
+            <h2>{% trans "Sitemap" %}</h2>
+            <button type="button" class="sitemap-close" id="sitemapClose">×</button>
+        </div>
+        <ul class="sitemap-list">
+            <li><a href="{% url 'home' %}">{% trans "Home" %}</a></li>
+            <li><a href="{% url 'about' %}">{% trans "About" %}</a></li>
+            <li><a href="{% url 'services' %}">{% trans "Services" %}</a></li>
+            <li><a href="{% url 'service_websites' %}">{% trans "Website development" %}</a></li>
+            <li><a href="{% url 'service_smm' %}">{% trans "Social media management" %}</a></li>
+            <li><a href="{% url 'service_ecommerce' %}">{% trans "Uzum & Yandex Market" %}</a></li>
+            <li><a href="{% url 'service_branding' %}">{% trans "Branding & design" %}</a></li>
+            <li><a href="{% url 'portfolio' %}">{% trans "Portfolio" %}</a></li>
+            <li><a href="{% url 'blog' %}">{% trans "Blog" %}</a></li>
+            <li><a href="{% url 'contact' %}">{% trans "Contact" %}</a></li>
+        </ul>
+    </div>
+</div>
+
+<!-- Main JS -->
+<script src="{% static 'website/js/main.js' %}"></script>
+
+<!-- Lottie Player for Animations -->
+<script src="https://unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,124 @@
+{% extends "website/base.html" %}
+{% load static %}
+{% load i18n %}
+
+{% block title %}{% trans "Blog | Bakhromov Group" %}{% endblock %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="{% static 'website/css/blog.css' %}">
+{% endblock %}
+
+{% block content %}
+
+<!-- HERO (NAVY) -->
+<section class="blog-hero">
+  <div class="container blog-hero-inner">
+    <h1 class="blog-title title-underline">{% trans "Blog" %}</h1>
+    <p class="blog-sub">
+      {% trans "Updates about what we build right now, and daily posts from our teams." %}
+    </p>
+  </div>
+</section>
+
+<!-- CURRENT PROJECT (GRAY) -->
+<section class="section light">
+  <div class="container">
+    <h2 class="section-title title-underline">{% trans "Current project" %}</h2>
+    <p class="section-sub">{% trans "What we are working on right now." %}</p>
+
+    {% if active_project %}
+    <div class="project-card">
+      <div class="project-left">
+        <div class="project-pill">{{ active_project.status }}</div>
+        <h3 class="project-title">{{ active_project.title }}</h3>
+        <p class="project-text">{{ active_project.summary }}</p>
+
+        <div class="project-actions">
+          {% if active_project.external_link %}
+          <a class="btn btn-gold" href="{{ active_project.external_link }}" target="_blank" rel="noopener">
+            {% trans "Open project" %}
+          </a>
+          {% endif %}
+          <span class="project-updated">{% trans "Updated" %}: {{ active_project.updated_at|date:"d M Y" }}</span>
+        </div>
+      </div>
+
+      {% if active_project.cover %}
+      <div class="project-media">
+        <img src="{{ active_project.cover.url }}" alt="{{ active_project.title }}">
+      </div>
+      {% endif %}
+    </div>
+    {% else %}
+    <div class="empty-box">
+      {% trans "No project update yet. Add one from the admin panel." %}
+    </div>
+    {% endif %}
+  </div>
+</section>
+
+<!-- TEAM BLOGS (NAVY) -->
+<section class="section navy">
+  <div class="container">
+    <h2 class="section-title on-navy title-underline">{% trans "Team blogs" %}</h2>
+    <p class="section-sub on-navy">
+      {% trans "Development, SMM, and Accounting — posts, videos, and behind-the-scenes." %}
+    </p>
+
+    <div class="blog-filters">
+      <a class="filter {% if not team_filter %}active{% endif %}" href="{% url 'blog' %}">{% trans "All" %}</a>
+      <a class="filter {% if team_filter == 'development' %}active{% endif %}" href="{% url 'blog' %}?team=development#team-development">{% trans "Development" %}</a>
+      <a class="filter {% if team_filter == 'smm' %}active{% endif %}" href="{% url 'blog' %}?team=smm#team-smm">{% trans "SMM" %}</a>
+      <a class="filter {% if team_filter == 'accounting' %}active{% endif %}" href="{% url 'blog' %}?team=accounting#team-accounting">{% trans "Accounting" %}</a>
+    </div>
+
+    <!-- Anchors for About page buttons -->
+    <div id="team-development" class="team-anchor"></div>
+    <div id="team-smm" class="team-anchor"></div>
+    <div id="team-accounting" class="team-anchor"></div>
+
+    <div class="post-grid">
+      {% for post in posts %}
+      <article class="post-card reveal">
+        <div class="post-top">
+          <span class="post-pill">{{ post.get_team_display }}</span>
+          <span class="post-date">{{ post.created_at|date:"d M Y" }}</span>
+        </div>
+
+        <h3 class="post-title">{{ post.title }}</h3>
+        {% if post.excerpt %}
+        <p class="post-text">{{ post.excerpt }}</p>
+        {% endif %}
+
+        {% if post.cover %}
+        <div class="post-media">
+          <img src="{{ post.cover.url }}" alt="{{ post.title }}">
+        </div>
+        {% endif %}
+
+        {% if post.video_url %}
+        <a class="post-link" href="{{ post.video_url }}" target="_blank" rel="noopener">
+          {% trans "Watch video" %} →
+        </a>
+        {% endif %}
+      </article>
+      {% empty %}
+      <div class="empty-box on-navy">
+        {% trans "No posts yet. Add Blog Posts from the admin panel." %}
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<script>
+  const els = document.querySelectorAll('.reveal');
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) e.target.classList.add('in');
+    });
+  }, { threshold: 0.12 });
+  els.forEach(el => io.observe(el));
+</script>
+
+{% endblock %}

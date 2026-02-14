@@ -1,0 +1,165 @@
+{% extends "website/base.html" %}
+{% load static %}
+{% load i18n %}
+
+{% block title %}{% trans "SMM & Content System | Bakhromov Group" %}{% endblock %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="{% static 'website/css/service_detail.css' %}">
+{% endblock %}
+
+{% block content %}
+
+<section class="sd-hero dark">
+  <div class="container sd-hero-inner">
+
+    <div>
+      <p class="eyebrow">{% trans "SOCIAL MEDIA" %}</p>
+
+      <h1 class="sd-title title-underline">{% trans "SMM & Content System" %}</h1>
+
+      <p class="sd-sub">
+        {% trans "We build a consistent content machine: strategy, templates, captions, publishing, and growth — so your brand looks premium every week." %}
+      </p>
+
+      <div class="about-actions">
+        <a class="btn-primary" href="{% url 'contact' %}">{% trans "Book a free consultation" %}</a>
+        <a class="btn-outline" href="{% url 'services' %}">{% trans "Back to services" %}</a>
+      </div>
+
+      <div class="sd-kpis">
+        <div class="sd-kpi"><strong>{% trans "CONSISTENCY" %}</strong><span>{% trans "Templates + system" %}</span></div>
+        <div class="sd-kpi"><strong>{% trans "STRATEGY" %}</strong><span>{% trans "Clear content plan" %}</span></div>
+        <div class="sd-kpi"><strong>{% trans "GROWTH" %}</strong><span>{% trans "Monthly improvements" %}</span></div>
+      </div>
+    </div>
+
+    <div class="sd-hero-media">
+      <lottie-player 
+        src="{% static 'website/animations/service-smm.json' %}" 
+        background="transparent" 
+        speed="1" 
+        style="width: 100%; height: 400px; object-fit: contain; transform: scale(1.1);" 
+        loop 
+        autoplay>
+      </lottie-player>
+    </div>
+
+  </div>
+</section>
+
+<section class="section gray">
+  <div class="container">
+    <h2 class="section-title title-underline">{% trans "What's included" %}</h2>
+    <p class="section-sub">{% trans "Not \"random posts\" — a full system." %}</p>
+
+    <div class="sd-grid">
+      <div class="sd-block">
+        <h3 class="title-underline">{% trans "Strategy" %}</h3>
+        <p>{% trans "We define positioning, content pillars, tone, and weekly structure." %}</p>
+        <ul class="sd-list">
+          <li>{% trans "Brand positioning + audience" %}</li>
+          <li>{% trans "Content pillars" %}</li>
+          <li>{% trans "Monthly plan" %}</li>
+        </ul>
+      </div>
+
+      <div class="sd-block">
+        <h3 class="title-underline">{% trans "Design templates" %}</h3>
+        <p>{% trans "Premium post templates that match your website and brand." %}</p>
+        <ul class="sd-list">
+          <li>{% trans "Feed templates" %}</li>
+          <li>{% trans "Story templates" %}</li>
+          <li>{% trans "Highlights structure" %}</li>
+        </ul>
+      </div>
+
+      <div class="sd-block">
+        <h3 class="title-underline">{% trans "Publishing & management" %}</h3>
+        <p>{% trans "We post, manage, and keep everything consistent." %}</p>
+        <ul class="sd-list">
+          <li>{% trans "Posting schedule" %}</li>
+          <li>{% trans "Captions + hashtags" %}</li>
+          <li>{% trans "Basic communication support" %}</li>
+        </ul>
+      </div>
+
+      <div class="sd-block">
+        <h3 class="title-underline">{% trans "Growth" %}</h3>
+        <p>{% trans "We improve what works and remove what doesn't." %}</p>
+        <ul class="sd-list">
+          <li>{% trans "Monthly performance review" %}</li>
+          <li>{% trans "Improve content based on results" %}</li>
+          <li>{% trans "Growth recommendations" %}</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section dark sd-navy">
+  <div class="container">
+    <h2 class="section-title title-underline">{% trans "How we run SMM" %}</h2>
+    <p class="section-sub sd-sub-light">{% trans "Clear workflow — professional result." %}</p>
+
+    <div class="steps-grid">
+      <div class="glass-mini">
+        <div class="step-num">01</div>
+        <h3 class="title-underline">{% trans "Audit" %}</h3>
+        <p>{% trans "We review your brand, competitors, and content level." %}</p>
+      </div>
+      <div class="glass-mini">
+        <div class="step-num">02</div>
+        <h3 class="title-underline">{% trans "System" %}</h3>
+        <p>{% trans "Templates, plan, content rules, and posting rhythm." %}</p>
+      </div>
+      <div class="glass-mini">
+        <div class="step-num">03</div>
+        <h3 class="title-underline">{% trans "Execute" %}</h3>
+        <p>{% trans "Design + captions + publishing + consistency." %}</p>
+      </div>
+      <div class="glass-mini">
+        <div class="step-num">04</div>
+        <h3 class="title-underline">{% trans "Improve" %}</h3>
+        <p>{% trans "Monthly review and upgrades for growth." %}</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section light">
+  <div class="container">
+    <h2 class="section-title title-underline">{% trans "FAQ" %}</h2>
+    <div class="sd-faq">
+      <details>
+        <summary>{% trans "Do you work with Instagram + Telegram together?" %}</summary>
+        <p>{% trans "Yes. We can manage multiple platforms under one strategy." %}</p>
+      </details>
+      <details>
+        <summary>{% trans "Do you create photos/videos?" %}</summary>
+        <p>{% trans "We can support content creation depending on your plan and resources." %}</p>
+      </details>
+      <details>
+        <summary>{% trans "Can you match style with the website?" %}</summary>
+        <p>{% trans "Yes — that's our advantage: brand consistency across everything." %}</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="section dark sd-navy">
+  <div class="container">
+    <div class="cta-navy">
+      <div class="cta-navy-left">
+        <h2 class="title-underline">{% trans "Want a premium content system?" %}</h2>
+        <p class="sd-sub-light">{% trans "Tell us your niche — we'll propose a plan." %}</p>
+      </div>
+      <div class="cta-navy-right">
+        <a class="btn-primary" href="{% url 'contact' %}">{% trans "Contact us" %}</a>
+        <a class="btn-outline" href="{% url 'portfolio' %}">{% trans "Explore portfolio" %}</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+{% endblock %}

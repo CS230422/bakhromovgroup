@@ -1,0 +1,138 @@
+{% extends "website/base.html" %}
+{% load static %}
+{% load i18n %}
+
+{% block title %}{% trans "Uzum & Yandex Market | Bakhromov Group" %}{% endblock %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="{% static 'website/css/service_detail.css' %}">
+{% endblock %}
+
+{% block content %}
+
+<section class="sd-hero dark">
+  <div class="container sd-hero-inner">
+
+    <div>
+      <p class="eyebrow">{% trans "E-COMMERCE" %}</p>
+      <h1 class="sd-title title-underline">{% trans "Uzum & Yandex Market Setup" %}</h1>
+      <p class="sd-sub">
+        {% trans "We build your marketplace system: seller setup, product cards, media, titles, descriptions, and ongoing management — so you sell professionally." %}
+      </p>
+
+      <div class="about-actions">
+        <a class="btn-primary" href="{% url 'contact' %}">{% trans "Book a free consultation" %}</a>
+        <a class="btn-outline" href="{% url 'services' %}">{% trans "Back to services" %}</a>
+      </div>
+
+      <div class="sd-kpis">
+        <div class="sd-kpi"><strong>{% trans "SETUP" %}</strong><span>{% trans "Account + structure" %}</span></div>
+        <div class="sd-kpi"><strong>{% trans "CARDS" %}</strong><span>{% trans "Premium listings" %}</span></div>
+        <div class="sd-kpi"><strong>{% trans "ADS" %}</strong><span>{% trans "Growth support" %}</span></div>
+      </div>
+    </div>
+
+    <div class="sd-hero-media">
+      <lottie-player 
+        src="{% static 'website/animations/service-ecommerce.json' %}" 
+        background="transparent" 
+        speed="1" 
+        style="width: 100%; height: 400px; object-fit: contain;" 
+        loop 
+        autoplay>
+      </lottie-player>
+    </div>
+
+  </div>
+</section>
+
+<section class="section gray">
+  <div class="container">
+    <h2 class="section-title title-underline">{% trans "What's included" %}</h2>
+    <p class="section-sub">{% trans "A marketplace system, not \"just uploads\"." %}</p>
+
+    <div class="sd-grid">
+      <div class="sd-block">
+        <h3 class="title-underline">{% trans "Seller setup" %}</h3>
+        <p>{% trans "We help with account structure, categories, and readiness." %}</p>
+        <ul class="sd-list">
+          <li>{% trans "Seller profile setup" %}</li>
+          <li>{% trans "Category structure" %}</li>
+          <li>{% trans "Logistics basics preparation" %}</li>
+        </ul>
+      </div>
+
+      <div class="sd-block">
+        <h3 class="title-underline">{% trans "Product cards" %}</h3>
+        <p>{% trans "Professional product titles, descriptions, and visuals." %}</p>
+        <ul class="sd-list">
+          <li>{% trans "SEO-friendly titles" %}</li>
+          <li>{% trans "Clean descriptions" %}</li>
+          <li>{% trans "Media guidance" %}</li>
+        </ul>
+      </div>
+
+      <div class="sd-block">
+        <h3 class="title-underline">{% trans "Uploads & organization" %}</h3>
+        <p>{% trans "We organize the catalog so it's easy to scale." %}</p>
+        <ul class="sd-list">
+          <li>{% trans "Bulk uploading support" %}</li>
+          <li>{% trans "Attribute/variant structure" %}</li>
+          <li>{% trans "Clean product grouping" %}</li>
+        </ul>
+      </div>
+
+      <div class="sd-block">
+        <h3 class="title-underline">{% trans "Growth support" %}</h3>
+        <p>{% trans "We help improve results after launch." %}</p>
+        <ul class="sd-list">
+          <li>{% trans "Product optimization" %}</li>
+          <li>{% trans "Advertising recommendations" %}</li>
+          <li>{% trans "Monthly improvements" %}</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section dark sd-navy">
+  <div class="container">
+    <h2 class="section-title title-underline">{% trans "How we work" %}</h2>
+    <p class="section-sub sd-sub-light">{% trans "Clear steps for stable marketplace sales." %}</p>
+
+    <div class="steps-grid">
+      <div class="glass-mini"><div class="step-num">01</div><h3 class="title-underline">{% trans "Audit" %}</h3><p>{% trans "We check your product line, competitors, and pricing position." %}</p></div>
+      <div class="glass-mini"><div class="step-num">02</div><h3 class="title-underline">{% trans "Setup" %}</h3><p>{% trans "Seller structure, categories, and readiness to upload." %}</p></div>
+      <div class="glass-mini"><div class="step-num">03</div><h3 class="title-underline">{% trans "Cards" %}</h3><p>{% trans "Titles, descriptions, media, and clean catalog organization." %}</p></div>
+      <div class="glass-mini"><div class="step-num">04</div><h3 class="title-underline">{% trans "Improve" %}</h3><p>{% trans "Optimization and growth recommendations after launch." %}</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section light">
+  <div class="container">
+    <h2 class="section-title title-underline">{% trans "FAQ" %}</h2>
+    <div class="sd-faq">
+      <details><summary>{% trans "Do you manage both Uzum and Yandex?" %}</summary><p>{% trans "Yes, we can set up and support both marketplaces." %}</p></details>
+      <details><summary>{% trans "Do you write titles and descriptions?" %}</summary><p>{% trans "Yes — we optimize listings for clarity and conversion." %}</p></details>
+      <details><summary>{% trans "Can you help with advertising?" %}</summary><p>{% trans "Yes — we can recommend and support ad setup depending on your plan." %}</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="section dark sd-navy">
+  <div class="container">
+    <div class="cta-navy">
+      <div class="cta-navy-left">
+        <h2 class="title-underline">{% trans "Ready to sell on marketplaces?" %}</h2>
+        <p class="sd-sub-light">{% trans "Tell us your product category — we'll propose a plan." %}</p>
+      </div>
+      <div class="cta-navy-right">
+        <a class="btn-primary" href="{% url 'contact' %}">{% trans "Contact us" %}</a>
+        <a class="btn-outline" href="{% url 'portfolio' %}">{% trans "Explore portfolio" %}</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+{% endblock %}

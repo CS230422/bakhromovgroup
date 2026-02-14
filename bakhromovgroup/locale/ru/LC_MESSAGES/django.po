@@ -1,0 +1,1328 @@
+# Russian translations for Bakhromov Group
+# Copyright (C) 2024
+msgid ""
+msgstr ""
+"Project-Id-Version: 1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+# Navigation
+msgid "Home"
+msgstr "Главная"
+
+msgid "About"
+msgstr "О нас"
+
+msgid "Services"
+msgstr "Услуги"
+
+msgid "Portfolio"
+msgstr "Портфолио"
+
+msgid "Blog"
+msgstr "Блог"
+
+msgid "Contact"
+msgstr "Контакты"
+
+msgid "Toggle navigation"
+msgstr "Переключить навигацию"
+
+# Footer
+msgid "Digital solutions for businesses in Uzbekistan."
+msgstr "Цифровые решения для бизнеса в Узбекистане."
+
+msgid "Social media"
+msgstr "Социальные сети"
+
+msgid "Phone"
+msgstr "Телефон"
+
+msgid "Email"
+msgstr "Эл. почта"
+
+msgid "All rights reserved. Made in Uzbekistan"
+msgstr "Все права защищены. Сделано в Узбекистане"
+
+msgid "Sitemap"
+msgstr "Карта сайта"
+
+msgid "Website development"
+msgstr "Разработка сайтов"
+
+msgid "Social media management"
+msgstr "Управление соцсетями"
+
+msgid "Uzum & Yandex Market"
+msgstr "Uzum и Yandex Market"
+
+msgid "Branding & design"
+msgstr "Брендинг и дизайн"
+
+# Home Page
+msgid "Bakhromov Group — Digital Solutions in Uzbekistan"
+msgstr "Bakhromov Group — Цифровые решения в Узбекистане"
+
+msgid "We Build Your Digital Future"
+msgstr "Мы строим ваше цифровое будущее"
+
+msgid "Websites, social media, and e-commerce solutions for modern businesses in Uzbekistan."
+msgstr "Сайты, социальные сети и решения для электронной коммерции для современного бизнеса в Узбекистане."
+
+msgid "Book a free consultation"
+msgstr "Записаться на бесплатную консультацию"
+
+msgid "View services"
+msgstr "Посмотреть услуги"
+
+msgid "From idea to launch – we create clean, modern and result-driven digital products."
+msgstr "От идеи до запуска — мы создаём чистые, современные и эффективные цифровые продукты."
+
+msgid "What we do"
+msgstr "Что мы делаем"
+
+msgid "Complete Digital Services"
+msgstr "Полный спектр цифровых услуг"
+
+msgid "We help companies launch modern websites, manage Instagram and Telegram, and sell on Uzum and Yandex Market with full technical support."
+msgstr "Мы помогаем компаниям запускать современные сайты, управлять Instagram и Telegram, а также продавать на Uzum и Yandex Market с полной технической поддержкой."
+
+msgid "Marketplace setup (Uzum / Yandex)"
+msgstr "Настройка маркетплейсов (Uzum / Yandex)"
+
+msgid "Branding and visual identity"
+msgstr "Брендинг и визуальная идентичность"
+
+msgid "Complete Digital Services in One Place"
+msgstr "Все цифровые услуги в одном месте"
+
+msgid "We provide end-to-end digital solutions so you can focus on your business while we handle technology and design."
+msgstr "Мы предоставляем комплексные цифровые решения, чтобы вы могли сосредоточиться на бизнесе, а мы занимались технологиями и дизайном."
+
+msgid "Website Development"
+msgstr "Разработка сайтов"
+
+msgid "Fast, modern websites for business — landing pages, corporate sites, online shops."
+msgstr "Быстрые, современные сайты для бизнеса — лендинги, корпоративные сайты, интернет-магазины."
+
+msgid "Learn more"
+msgstr "Подробнее"
+
+msgid "Social Media Management"
+msgstr "Управление соцсетями"
+
+msgid "Content planning, design templates, and monthly account growth strategies."
+msgstr "Планирование контента, шаблоны дизайна и стратегии ежемесячного роста аккаунта."
+
+msgid "E-commerce"
+msgstr "Электронная коммерция"
+
+msgid "Seller account(Uzum & Yandex Market) setup, product uploads, descriptions, and advertising management."
+msgstr "Настройка аккаунта продавца (Uzum и Yandex Market), загрузка товаров, описания и управление рекламой."
+
+msgid "Business Apps & Tools"
+msgstr "Бизнес-приложения и инструменты"
+
+msgid "Custom web and mobile applications to automate workflows, dashboards, and internal tools"
+msgstr "Кастомные веб- и мобильные приложения для автоматизации рабочих процессов, дашборды и внутренние инструменты"
+
+msgid "Automation & Chat Bots"
+msgstr "Автоматизация и чат-боты"
+
+msgid "Smart Telegram bots for businesses: automation, orders, CRM integration, support systems, and interactive tools for customers."
+msgstr "Умные Telegram-боты для бизнеса: автоматизация, заказы, интеграция с CRM, системы поддержки и интерактивные инструменты для клиентов."
+
+msgid "Business Accounting Services"
+msgstr "Услуги бухгалтерии для бизнеса"
+
+msgid "Bookkeeping, expense tracking, monthly financial reports, tax documentation, and full financial management support."
+msgstr "Бухгалтерский учёт, отслеживание расходов, ежемесячные финансовые отчёты, налоговая документация и полная поддержка финансового управления."
+
+msgid "Why Choose Bakhromov Group?"
+msgstr "Почему выбирают Bakhromov Group?"
+
+msgid "We combine modern design, fast development and marketplace expertise to help your business grow."
+msgstr "Мы сочетаем современный дизайн, быструю разработку и экспертизу в маркетплейсах, чтобы помочь вашему бизнесу расти."
+
+msgid "Premium design"
+msgstr "Премиум-дизайн"
+
+msgid "Clean, modern and mobile-friendly interfaces so your brand looks strong and trustworthy."
+msgstr "Чистые, современные и мобильные интерфейсы, чтобы ваш бренд выглядел сильным и надёжным."
+
+msgid "Fast development"
+msgstr "Быстрая разработка"
+
+msgid "We build websites on Django with clear structure, ready for future growth and integrations."
+msgstr "Мы создаём сайты на Django с чёткой структурой, готовые к будущему росту и интеграциям."
+
+msgid "Marketplace expertise"
+msgstr "Экспертиза в маркетплейсах"
+
+msgid "Experience with Uzum & Yandex Market: account setup, product upload, titles and media."
+msgstr "Опыт работы с Uzum и Yandex Market: настройка аккаунта, загрузка товаров, заголовки и медиа."
+
+msgid "Clear communication"
+msgstr "Чёткая коммуникация"
+
+msgid "Transparent pricing, regular updates and support in Russian, Uzbek and English."
+msgstr "Прозрачные цены, регулярные обновления и поддержка на русском, узбекском и английском языках."
+
+msgid "Where Our Work Lives"
+msgstr "Наши работы"
+
+msgid "Real projects we've built for our clients."
+msgstr "Реальные проекты, которые мы создали для наших клиентов."
+
+msgid "project"
+msgstr "проект"
+
+msgid "We are currently working on our first public projects. Contact us and your brand can be one of the first featured here."
+msgstr "Сейчас мы работаем над первыми публичными проектами. Свяжитесь с нами, и ваш бренд может стать одним из первых, представленных здесь."
+
+msgid "Let's Work Together"
+msgstr "Давайте работать вместе"
+
+msgid "Tell us about your website, app, marketplace or automation idea – we'll come back with a clear plan and next steps."
+msgstr "Расскажите нам о вашей идее сайта, приложения, маркетплейса или автоматизации — мы вернёмся с чётким планом и следующими шагами."
+
+# About Page
+msgid "About | Bakhromov Group"
+msgstr "О нас | Bakhromov Group"
+
+msgid "ABOUT BAKHROMOV GROUP"
+msgstr "О BAKHROMOV GROUP"
+
+msgid "Full digital service for businesses in Uzbekistan"
+msgstr "Полный цифровой сервис для бизнеса в Узбекистане"
+
+msgid "We deliver complete solutions: websites, Telegram bots, business apps, e-commerce setup (Uzum / Yandex), social media management, and accounting support — with clear communication and responsibility."
+msgstr "Мы предоставляем комплексные решения: сайты, Telegram-боты, бизнес-приложения, настройка электронной коммерции (Uzum / Yandex), управление соцсетями и бухгалтерская поддержка — с чёткой коммуникацией и ответственностью."
+
+msgid "OUR MISSION"
+msgstr "НАША МИССИЯ"
+
+msgid "Build trust, growth, and automation"
+msgstr "Строим доверие, рост и автоматизацию"
+
+msgid "We help business owners look premium online, sell more, and run faster with reliable systems, clear branding, and smart operations."
+msgstr "Мы помогаем владельцам бизнеса выглядеть премиально в интернете, продавать больше и работать быстрее с надёжными системами, чётким брендингом и умными операциями."
+
+msgid "Premium design + modern UI"
+msgstr "Премиум-дизайн + современный UI"
+
+msgid "Django development + admin control"
+msgstr "Разработка на Django + админ-панель"
+
+msgid "Strong content + clear strategy"
+msgstr "Сильный контент + чёткая стратегия"
+
+msgid "Support and long-term partnership"
+msgstr "Поддержка и долгосрочное партнёрство"
+
+msgid "How our service works"
+msgstr "Как работает наш сервис"
+
+msgid "We are organized like a real group: each direction has its own specialist — so your business gets complete support, not just one person doing everything."
+msgstr "Мы организованы как настоящая группа: у каждого направления свой специалист — так ваш бизнес получает полную поддержку, а не один человек делает всё."
+
+msgid "One team, multiple directions"
+msgstr "Одна команда, несколько направлений"
+
+msgid "Many businesses need more than a website. They also need content, sales channels, automation, and documentation. We combine those services under one roof."
+msgstr "Многим компаниям нужно больше, чем просто сайт. Им также нужны контент, каналы продаж, автоматизация и документация. Мы объединяем эти услуги под одной крышей."
+
+msgid "Development:"
+msgstr "Разработка:"
+
+msgid "website + admin system + deployment"
+msgstr "сайт + админ-система + развёртывание"
+
+msgid "SMM:"
+msgstr "SMM:"
+
+msgid "content plan + design + posting + growth"
+msgstr "план контента + дизайн + публикация + рост"
+
+msgid "Accounting:"
+msgstr "Бухгалтерия:"
+
+msgid "documentation + structured business support"
+msgstr "документация + структурированная бизнес-поддержка"
+
+msgid "You negotiate once"
+msgstr "Вы договариваетесь один раз"
+
+msgid "You don't need to search separate freelancers. You talk to one group, we build a clear plan, and the right specialist works on your task."
+msgstr "Вам не нужно искать отдельных фрилансеров. Вы общаетесь с одной группой, мы составляем чёткий план, и нужный специалист работает над вашей задачей."
+
+msgid "Clear responsibility"
+msgstr "Чёткая ответственность"
+
+msgid "Each service has a responsible person."
+msgstr "У каждой услуги есть ответственное лицо."
+
+msgid "Real content"
+msgstr "Реальный контент"
+
+msgid "Photo & video creation supports your SMM."
+msgstr "Создание фото и видео поддерживает ваш SMM."
+
+msgid "Future-ready"
+msgstr "Готовность к будущему"
+
+msgid "We build systems that can grow with your business."
+msgstr "Мы создаём системы, которые могут расти вместе с вашим бизнесом."
+
+msgid "Our teams"
+msgstr "Наши команды"
+
+msgid "Three main directions — enough to cover business needs professionally."
+msgstr "Три основных направления — достаточно, чтобы профессионально покрыть потребности бизнеса."
+
+msgid "DEVELOPMENT"
+msgstr "РАЗРАБОТКА"
+
+msgid "Django websites, admin panels, automation tools, and business apps — built with clean structure and reliable deployment."
+msgstr "Django-сайты, админ-панели, инструменты автоматизации и бизнес-приложения — созданные с чистой структурой и надёжным развёртыванием."
+
+msgid "See the team"
+msgstr "Посмотреть команду"
+
+msgid "SMM"
+msgstr "SMM"
+
+msgid "Instagram / Telegram / LinkedIn: content plan, post designs, captions, publishing, and growth strategy — supported by real photo & video."
+msgstr "Instagram / Telegram / LinkedIn: план контента, дизайн постов, подписи, публикация и стратегия роста — с поддержкой реального фото и видео."
+
+msgid "ACCOUNTING"
+msgstr "БУХГАЛТЕРИЯ"
+
+msgid "Documentation setup and accounting support for businesses that want structure, clarity, and professional control."
+msgstr "Настройка документации и бухгалтерская поддержка для бизнеса, который хочет структуру, ясность и профессиональный контроль."
+
+msgid "How we work"
+msgstr "Как мы работаем"
+
+msgid "Simple and professional — you always know what's happening and what's next."
+msgstr "Просто и профессионально — вы всегда знаете, что происходит и что дальше."
+
+msgid "Discovery"
+msgstr "Исследование"
+
+msgid "We clarify your goal, audience, and what success looks like."
+msgstr "Мы уточняем вашу цель, аудиторию и то, как выглядит успех."
+
+msgid "How we do it"
+msgstr "Как мы это делаем"
+
+msgid "Short interview: business goal + competitors"
+msgstr "Короткое интервью: цель бизнеса + конкуренты"
+
+msgid "We define target audience + main offer"
+msgstr "Определяем целевую аудиторию + основное предложение"
+
+msgid "We collect content: logo, photos, texts (or we create them)"
+msgstr "Собираем контент: логотип, фото, тексты (или создаём их)"
+
+msgid "Plan"
+msgstr "План"
+
+msgid "We propose structure, timeline, and a clear plan you can approve."
+msgstr "Предлагаем структуру, график и чёткий план, который вы можете утвердить."
+
+msgid "Site map / content plan"
+msgstr "Карта сайта / план контента"
+
+msgid "Design direction + colors + layout decisions"
+msgstr "Направление дизайна + цвета + решения по макету"
+
+msgid "Task breakdown + timeline + responsibilities"
+msgstr "Разбивка задач + график + ответственность"
+
+msgid "Build"
+msgstr "Создание"
+
+msgid "Design + development with updates. You review and we improve fast."
+msgstr "Дизайн + разработка с обновлениями. Вы проверяете, а мы быстро улучшаем."
+
+msgid "Frontend UI + responsive design"
+msgstr "Frontend UI + адаптивный дизайн"
+
+msgid "Backend (Django) + admin control"
+msgstr "Backend (Django) + админ-панель"
+
+msgid "Weekly updates and revisions"
+msgstr "Еженедельные обновления и правки"
+
+msgid "Launch & support"
+msgstr "Запуск и поддержка"
+
+msgid "We deploy, test, and support changes so your business keeps growing."
+msgstr "Мы развёртываем, тестируем и поддерживаем изменения, чтобы ваш бизнес продолжал расти."
+
+msgid "Deployment + SSL + speed checks"
+msgstr "Развёртывание + SSL + проверка скорости"
+
+msgid "Testing on phone / tablet / PC"
+msgstr "Тестирование на телефоне / планшете / ПК"
+
+msgid "Support plan: edits, improvements, growth"
+msgstr "План поддержки: правки, улучшения, рост"
+
+msgid "Our promise"
+msgstr "Наше обещание"
+
+msgid "We focus on trust — that's why we work with clear communication and real responsibility."
+msgstr "Мы фокусируемся на доверии — поэтому работаем с чёткой коммуникацией и реальной ответственностью."
+
+msgid "Transparent updates, clear deadlines, quick responses."
+msgstr "Прозрачные обновления, чёткие сроки, быстрые ответы."
+
+msgid "Modern style that makes your brand look strong and trustworthy."
+msgstr "Современный стиль, который делает ваш бренд сильным и надёжным."
+
+msgid "Admin-friendly control"
+msgstr "Удобное управление для админа"
+
+msgid "You can manage content from admin instead of editing code."
+msgstr "Вы можете управлять контентом из админ-панели вместо редактирования кода."
+
+msgid "Long-term support"
+msgstr "Долгосрочная поддержка"
+
+msgid "After launch we help with edits, improvements, and growth."
+msgstr "После запуска мы помогаем с правками, улучшениями и ростом."
+
+msgid "Our principles"
+msgstr "Наши принципы"
+
+msgid "What clients usually appreciate most when working with us."
+msgstr "Что клиенты обычно ценят больше всего при работе с нами."
+
+msgid "Professional structure"
+msgstr "Профессиональная структура"
+
+msgid "We build systems that are easy to manage and easy to grow."
+msgstr "Мы создаём системы, которыми легко управлять и легко масштабировать."
+
+msgid "Real results"
+msgstr "Реальные результаты"
+
+msgid "Not only \"beautiful\". We focus on trust, speed, and business impact."
+msgstr "Не только \"красиво\". Мы фокусируемся на доверии, скорости и бизнес-эффекте."
+
+msgid "One partner"
+msgstr "Один партнёр"
+
+msgid "Web + SMM + accounting support — one group, one plan, one responsibility."
+msgstr "Веб + SMM + бухгалтерская поддержка — одна группа, один план, одна ответственность."
+
+msgid "Let's work together"
+msgstr "Давайте работать вместе"
+
+msgid "Tell us what you need — and we'll respond with a clear plan and next steps."
+msgstr "Скажите нам, что вам нужно — и мы ответим чётким планом и следующими шагами."
+
+msgid "Contact us"
+msgstr "Свяжитесь с нами"
+
+msgid "Explore services"
+msgstr "Посмотреть услуги"
+
+# Services Page
+msgid "Services | Bakhromov Group"
+msgstr "Услуги | Bakhromov Group"
+
+msgid "SERVICES"
+msgstr "УСЛУГИ"
+
+msgid "Full digital support for businesses in Uzbekistan"
+msgstr "Полная цифровая поддержка для бизнеса в Узбекистане"
+
+msgid "We don't just \"make a website\". We build your full digital system: premium design, development, sales channels, automation, and support — so your business looks strong and grows faster."
+msgstr "Мы не просто \"делаем сайт\". Мы строим вашу полную цифровую систему: премиум-дизайн, разработка, каналы продаж, автоматизация и поддержка — чтобы ваш бизнес выглядел сильным и рос быстрее."
+
+msgid "Long-term support & growth"
+msgstr "Долгосрочная поддержка и рост"
+
+msgid "WHAT YOU GET"
+msgstr "ЧТО ВЫ ПОЛУЧАЕТЕ"
+
+msgid "A complete digital system"
+msgstr "Полную цифровую систему"
+
+msgid "We connect brand, website, content, marketplaces, and automation so everything works together."
+msgstr "Мы связываем бренд, сайт, контент, маркетплейсы и автоматизацию, чтобы всё работало вместе."
+
+msgid "Clear plan + timeline + responsibility"
+msgstr "Чёткий план + график + ответственность"
+
+msgid "Fast communication and weekly updates"
+msgstr "Быстрая коммуникация и еженедельные обновления"
+
+msgid "Admin-friendly system (edit without code)"
+msgstr "Удобная система для админа (редактирование без кода)"
+
+msgid "Deployment + SSL + technical support"
+msgstr "Развёртывание + SSL + техническая поддержка"
+
+msgid "Our core services"
+msgstr "Наши основные услуги"
+
+msgid "Each service has a dedicated specialist — but you communicate with one group. Choose a direction and see what's included."
+msgstr "У каждой услуги есть специалист — но вы общаетесь с одной группой. Выберите направление и посмотрите, что входит."
+
+msgid "Premium landing pages, corporate websites, and online shops — fast, clean, and scalable."
+msgstr "Премиум лендинги, корпоративные сайты и интернет-магазины — быстрые, чистые и масштабируемые."
+
+msgid "Open details"
+msgstr "Открыть детали"
+
+msgid "SMM & Content System"
+msgstr "SMM и система контента"
+
+msgid "Strategy, templates, captions, publishing, growth — Instagram / Telegram / LinkedIn."
+msgstr "Стратегия, шаблоны, подписи, публикация, рост — Instagram / Telegram / LinkedIn."
+
+msgid "Uzum & Yandex Market Setup"
+msgstr "Настройка Uzum и Yandex Market"
+
+msgid "Seller account setup, product cards, titles, media, ads, and full marketplace management."
+msgstr "Настройка аккаунта продавца, карточки товаров, заголовки, медиа, реклама и полное управление маркетплейсом."
+
+msgid "Business Apps & Automation"
+msgstr "Бизнес-приложения и автоматизация"
+
+msgid "Internal dashboards, CRM-like tools, calculators, portals — built around your workflow."
+msgstr "Внутренние дашборды, CRM-подобные инструменты, калькуляторы, порталы — построенные под ваш рабочий процесс."
+
+msgid "Telegram Bots & Systems"
+msgstr "Telegram-боты и системы"
+
+msgid "Orders, support, CRM integration, auto replies, payments, and smart customer flows."
+msgstr "Заказы, поддержка, интеграция с CRM, автоответы, платежи и умные потоки клиентов."
+
+msgid "Accounting Support"
+msgstr "Бухгалтерская поддержка"
+
+msgid "Documentation, bookkeeping support, structure, reporting — for businesses that want control."
+msgstr "Документация, бухгалтерская поддержка, структура, отчётность — для бизнеса, который хочет контроль."
+
+msgid "What we deliver to your business"
+msgstr "Что мы предоставляем вашему бизнесу"
+
+msgid "Not random tasks — a full system. Here's what clients usually receive."
+msgstr "Не случайные задачи — полная система. Вот что обычно получают клиенты."
+
+msgid "Premium brand presence"
+msgstr "Премиальное присутствие бренда"
+
+msgid "Modern design, trust-focused UI, and consistent visuals across website + social media."
+msgstr "Современный дизайн, UI, ориентированный на доверие, и единообразные визуалы на сайте + в соцсетях."
+
+msgid "Admin-friendly management"
+msgstr "Удобное управление для админа"
+
+msgid "Update content from admin — no need to edit code for small changes."
+msgstr "Обновляйте контент из админ-панели — не нужно редактировать код для мелких изменений."
+
+msgid "Sales channels setup"
+msgstr "Настройка каналов продаж"
+
+msgid "Marketplace readiness (Uzum/Yandex), funnels, lead forms, and conversion structure."
+msgstr "Готовность к маркетплейсам (Uzum/Yandex), воронки, формы лидов и структура конверсий."
+
+msgid "Automation & speed"
+msgstr "Автоматизация и скорость"
+
+msgid "Telegram bots, integrations, auto replies, internal tools — less manual work."
+msgstr "Telegram-боты, интеграции, автоответы, внутренние инструменты — меньше ручной работы."
+
+msgid "Weekly updates, transparent scope, and a plan you can approve."
+msgstr "Еженедельные обновления, прозрачный объём и план, который вы можете утвердить."
+
+msgid "Support after launch"
+msgstr "Поддержка после запуска"
+
+msgid "Fixes, improvements, new features — long-term partnership, not \"goodbye after delivery\"."
+msgstr "Исправления, улучшения, новые функции — долгосрочное партнёрство, а не \"до свидания после сдачи\"."
+
+msgid "Simple, professional, and predictable — you always know what's happening."
+msgstr "Просто, профессионально и предсказуемо — вы всегда знаете, что происходит."
+
+msgid "Goal, audience, competitors, and content collection."
+msgstr "Цель, аудитория, конкуренты и сбор контента."
+
+msgid "Structure, timeline, responsibilities, and clear proposal."
+msgstr "Структура, график, ответственность и чёткое предложение."
+
+msgid "Design + development + iterations with regular updates."
+msgstr "Дизайн + разработка + итерации с регулярными обновлениями."
+
+msgid "Deploy, test, and support improvements after launch."
+msgstr "Развёртывание, тестирование и поддержка улучшений после запуска."
+
+msgid "What most companies need"
+msgstr "Что нужно большинству компаний"
+
+msgid "Choose a direction — we'll build the right combination for your business."
+msgstr "Выберите направление — мы создадим правильную комбинацию для вашего бизнеса."
+
+msgid "START"
+msgstr "СТАРТ"
+
+msgid "Launch package"
+msgstr "Пакет запуска"
+
+msgid "Best for new businesses that want to look premium online and start getting leads."
+msgstr "Лучше всего для нового бизнеса, который хочет выглядеть премиально онлайн и начать получать лиды."
+
+msgid "Landing page or small corporate site"
+msgstr "Лендинг или небольшой корпоративный сайт"
+
+msgid "Brand style (colors + typography)"
+msgstr "Стиль бренда (цвета + типографика)"
+
+msgid "Lead form + WhatsApp/Telegram buttons"
+msgstr "Форма лидов + кнопки WhatsApp/Telegram"
+
+msgid "Deployment + SSL"
+msgstr "Развёртывание + SSL"
+
+msgid "GROW"
+msgstr "РОСТ"
+
+msgid "Growth package"
+msgstr "Пакет роста"
+
+msgid "For businesses that need content, consistency, and more sales channels."
+msgstr "Для бизнеса, которому нужен контент, последовательность и больше каналов продаж."
+
+msgid "Website improvements + new sections"
+msgstr "Улучшения сайта + новые разделы"
+
+msgid "SMM system: templates + plan"
+msgstr "SMM-система: шаблоны + план"
+
+msgid "Monthly support & improvements"
+msgstr "Ежемесячная поддержка и улучшения"
+
+msgid "SYSTEM"
+msgstr "СИСТЕМА"
+
+msgid "Automation package"
+msgstr "Пакет автоматизации"
+
+msgid "For companies that want speed, structure, and less manual operations."
+msgstr "Для компаний, которые хотят скорость, структуру и меньше ручных операций."
+
+msgid "Business app / internal tool"
+msgstr "Бизнес-приложение / внутренний инструмент"
+
+msgid "Telegram bot + integrations"
+msgstr "Telegram-бот + интеграции"
+
+msgid "Admin dashboards / reporting"
+msgstr "Админ-дашборды / отчётность"
+
+msgid "Support + future scaling"
+msgstr "Поддержка + будущее масштабирование"
+
+msgid "FAQ"
+msgstr "Частые вопросы"
+
+msgid "Quick answers before you contact us."
+msgstr "Быстрые ответы перед тем, как вы свяжетесь с нами."
+
+msgid "How long does a website take?"
+msgstr "Сколько времени занимает сайт?"
+
+msgid "Usually 7–21 days depending on content, complexity, and approvals."
+msgstr "Обычно 7–21 день в зависимости от контента, сложности и согласований."
+
+msgid "Do you support after launch?"
+msgstr "Вы поддерживаете после запуска?"
+
+msgid "Yes. We offer long-term support for edits, improvements, and growth."
+msgstr "Да. Мы предлагаем долгосрочную поддержку для правок, улучшений и роста."
+
+msgid "Can you manage marketplaces + SMM together?"
+msgstr "Можете управлять маркетплейсами + SMM вместе?"
+
+msgid "Yes — that's exactly our \"group\" model: one plan, multiple directions."
+msgstr "Да — это именно наша модель \"группы\": один план, несколько направлений."
+
+msgid "Do you work with Uzbek / Russian / English?"
+msgstr "Вы работаете на узбекском / русском / английском?"
+
+msgid "Yes, we can build and manage content in multiple languages."
+msgstr "Да, мы можем создавать и управлять контентом на нескольких языках."
+
+msgid "Let's build your system"
+msgstr "Давайте построим вашу систему"
+
+msgid "Explore portfolio"
+msgstr "Посмотреть портфолио"
+
+# Portfolio Page
+msgid "Portfolio | Bakhromov Group"
+msgstr "Портфолио | Bakhromov Group"
+
+msgid "PORTFOLIO"
+msgstr "ПОРТФОЛИО"
+
+msgid "Where our work lives"
+msgstr "Где живут наши работы"
+
+msgid "Real projects we've built for clients across websites, social media, e-commerce, apps, bots, and accounting services."
+msgstr "Реальные проекты, которые мы создали для клиентов: сайты, соцсети, электронная коммерция, приложения, боты и бухгалтерские услуги."
+
+msgid "Our Projects"
+msgstr "Наши проекты"
+
+msgid "Real brands and businesses we've worked with, grouped by service category."
+msgstr "Реальные бренды и компании, с которыми мы работали, сгруппированные по категориям услуг."
+
+msgid "No projects yet"
+msgstr "Пока нет проектов"
+
+msgid "Projects will appear here once added through the Django admin panel."
+msgstr "Проекты появятся здесь после добавления через Django админ-панель."
+
+msgid "How to add projects:"
+msgstr "Как добавить проекты:"
+
+msgid "1. Go to"
+msgstr "1. Перейти в"
+
+msgid "2. Click on \"Brand projects\""
+msgstr "2. Нажать на \"Brand projects\""
+
+msgid "3. Click \"Add Brand Project\""
+msgstr "3. Нажать \"Add Brand Project\""
+
+msgid "4. Upload logo, add name, website URL, and select category"
+msgstr "4. Загрузить логотип, добавить название, URL сайта и выбрать категорию"
+
+msgid "5. Check \"Is active\" and save"
+msgstr "5. Отметить \"Is active\" и сохранить"
+
+msgid "How to manage projects"
+msgstr "Как управлять проектами"
+
+msgid "All portfolio projects are managed through Django admin — no code required."
+msgstr "Все проекты портфолио управляются через Django админ — код не требуется."
+
+msgid "Add projects via admin"
+msgstr "Добавить проекты через админ"
+
+msgid "Log in to Django admin, go to \"Brand projects\", and add logos, links, and categories."
+msgstr "Войдите в Django админ, перейдите в \"Brand projects\" и добавьте логотипы, ссылки и категории."
+
+msgid "Automatic grouping"
+msgstr "Автоматическая группировка"
+
+msgid "Projects are automatically grouped by category (Websites, SMM, E-commerce, Apps, Bots, Accounting)."
+msgstr "Проекты автоматически группируются по категориям (Сайты, SMM, Электронная коммерция, Приложения, Боты, Бухгалтерия)."
+
+msgid "Show/hide projects"
+msgstr "Показать/скрыть проекты"
+
+msgid "Toggle \"is_active\" in admin to control which projects appear on the portfolio page."
+msgstr "Переключите \"is_active\" в админке, чтобы контролировать, какие проекты появляются на странице портфолио."
+
+msgid "Want to be featured here?"
+msgstr "Хотите быть представлены здесь?"
+
+msgid "Let's build something premium for your business."
+msgstr "Давайте создадим что-то премиальное для вашего бизнеса."
+
+# Blog Page
+msgid "Blog | Bakhromov Group"
+msgstr "Блог | Bakhromov Group"
+
+msgid "Updates about what we build right now, and daily posts from our teams."
+msgstr "Обновления о том, что мы создаём сейчас, и ежедневные посты от наших команд."
+
+msgid "Current project"
+msgstr "Текущий проект"
+
+msgid "What we are working on right now."
+msgstr "Над чем мы работаем сейчас."
+
+msgid "Open project"
+msgstr "Открыть проект"
+
+msgid "Updated"
+msgstr "Обновлено"
+
+msgid "No project update yet. Add one from the admin panel."
+msgstr "Пока нет обновлений проекта. Добавьте одно из админ-панели."
+
+msgid "Team blogs"
+msgstr "Блоги команд"
+
+msgid "Development, SMM, and Accounting — posts, videos, and behind-the-scenes."
+msgstr "Разработка, SMM и Бухгалтерия — посты, видео и закулисье."
+
+msgid "All"
+msgstr "Все"
+
+msgid "Watch video"
+msgstr "Смотреть видео"
+
+msgid "No posts yet. Add Blog Posts from the admin panel."
+msgstr "Пока нет постов. Добавьте посты блога из админ-панели."
+
+# Contact Page
+msgid "Contact | Bakhromov Group"
+msgstr "Контакты | Bakhromov Group"
+
+msgid "Tell us what you need — website, SMM, e-commerce, automation or accounting. We'll reply with a clear plan and next steps."
+msgstr "Скажите нам, что вам нужно — сайт, SMM, электронная коммерция, автоматизация или бухгалтерия. Мы ответим чётким планом и следующими шагами."
+
+msgid "Fast response"
+msgstr "Быстрый ответ"
+
+msgid "Professional team"
+msgstr "Профессиональная команда"
+
+msgid "Uzbek / Russian / English"
+msgstr "Узбекский / Русский / Английский"
+
+msgid "Send a message"
+msgstr "Отправить сообщение"
+
+msgid "We'll review your request and reply with a clear plan."
+msgstr "Мы рассмотрим ваш запрос и ответим чётким планом."
+
+msgid "Full name"
+msgstr "Полное имя"
+
+msgid "Your name"
+msgstr "Ваше имя"
+
+msgid "Subject"
+msgstr "Тема"
+
+msgid "Website / SMM / Bot / Accounting"
+msgstr "Сайт / SMM / Бот / Бухгалтерия"
+
+msgid "Message"
+msgstr "Сообщение"
+
+msgid "Tell us about your project..."
+msgstr "Расскажите нам о вашем проекте..."
+
+msgid "Send message"
+msgstr "Отправить сообщение"
+
+msgid "By sending this form you agree we can contact you back."
+msgstr "Отправляя эту форму, вы соглашаетесь, что мы можем связаться с вами."
+
+msgid "Contact details"
+msgstr "Контактные данные"
+
+msgid "Location"
+msgstr "Местоположение"
+
+msgid "Uzbekistan"
+msgstr "Узбекистан"
+
+msgid "Response time"
+msgstr "Время ответа"
+
+msgid "Usually within 24 hours"
+msgstr "Обычно в течение 24 часов"
+
+msgid "Working style"
+msgstr "Стиль работы"
+
+msgid "Plan → Build → Support"
+msgstr "План → Создание → Поддержка"
+
+msgid "Do you share pricing on the website?"
+msgstr "Вы делитесь ценами на сайте?"
+
+msgid "We share pricing after a short call or message, because every project scope is different."
+msgstr "Мы делимся ценами после короткого звонка или сообщения, потому что объём каждого проекта разный."
+
+msgid "Can you manage everything end-to-end?"
+msgstr "Можете управлять всем от начала до конца?"
+
+msgid "Yes — development, content creation, SMM, marketplace setup, and documentation support."
+msgstr "Да — разработка, создание контента, SMM, настройка маркетплейса и поддержка документации."
+
+msgid "Do you provide support after launch?"
+msgstr "Вы предоставляете поддержку после запуска?"
+
+msgid "Yes, we can maintain and improve your website/app after release."
+msgstr "Да, мы можем поддерживать и улучшать ваш сайт/приложение после релиза."
+
+msgid "Send your idea now — we will come back with a clear plan and next steps."
+msgstr "Отправьте свою идею сейчас — мы вернёмся с чётким планом и следующими шагами."
+
+# Service Detail Pages Common
+msgid "Back to services"
+msgstr "Назад к услугам"
+
+msgid "SPEED"
+msgstr "СКОРОСТЬ"
+
+msgid "Fast load + clean code"
+msgstr "Быстрая загрузка + чистый код"
+
+msgid "CONTROL"
+msgstr "КОНТРОЛЬ"
+
+msgid "Edit content in admin"
+msgstr "Редактировать контент в админке"
+
+msgid "SECURITY"
+msgstr "БЕЗОПАСНОСТЬ"
+
+msgid "SSL + best practices"
+msgstr "SSL + лучшие практики"
+
+msgid "What's included"
+msgstr "Что входит"
+
+msgid "A complete website system — not only design."
+msgstr "Полная система сайта — не только дизайн."
+
+msgid "Design & UI"
+msgstr "Дизайн и UI"
+
+msgid "Modern layout, premium visuals, mobile-first design, and brand consistency."
+msgstr "Современный макет, премиум-визуалы, мобильный дизайн и единообразие бренда."
+
+msgid "Homepage + internal pages"
+msgstr "Главная + внутренние страницы"
+
+msgid "CTA structure and conversion logic"
+msgstr "Структура CTA и логика конверсий"
+
+msgid "Responsive design for phones/tablets"
+msgstr "Адаптивный дизайн для телефонов/планшетов"
+
+msgid "Development (Django)"
+msgstr "Разработка (Django)"
+
+msgid "Clean architecture, admin panel, and scalable features."
+msgstr "Чистая архитектура, админ-панель и масштабируемые функции."
+
+msgid "Django backend + templates"
+msgstr "Django backend + шаблоны"
+
+msgid "Admin content control"
+msgstr "Контроль контента в админке"
+
+msgid "Forms, SEO basics, analytics readiness"
+msgstr "Формы, основы SEO, готовность к аналитике"
+
+msgid "Launch & performance"
+msgstr "Запуск и производительность"
+
+msgid "We deploy and make sure everything works reliably."
+msgstr "Мы развёртываем и убеждаемся, что всё работает надёжно."
+
+msgid "Domain setup + hosting"
+msgstr "Настройка домена + хостинг"
+
+msgid "SSL (HTTPS) + security config"
+msgstr "SSL (HTTPS) + настройка безопасности"
+
+msgid "Speed optimization + caching"
+msgstr "Оптимизация скорости + кеширование"
+
+msgid "Support"
+msgstr "Поддержка"
+
+msgid "After launch, we keep improving your system."
+msgstr "После запуска мы продолжаем улучшать вашу систему."
+
+msgid "Edits & improvements"
+msgstr "Правки и улучшения"
+
+msgid "New sections/features"
+msgstr "Новые разделы/функции"
+
+msgid "Monthly support options"
+msgstr "Варианты ежемесячной поддержки"
+
+msgid "How we build your website"
+msgstr "Как мы создаём ваш сайт"
+
+msgid "Clear steps — predictable result."
+msgstr "Чёткие шаги — предсказуемый результат."
+
+msgid "Goal, audience, competitors, content and requirements."
+msgstr "Цель, аудитория, конкуренты, контент и требования."
+
+msgid "Hero, sections, UI, and premium visual direction."
+msgstr "Hero, разделы, UI и премиальное визуальное направление."
+
+msgid "Django + admin + clean frontend + responsive testing."
+msgstr "Django + админ + чистый frontend + адаптивное тестирование."
+
+msgid "Launch"
+msgstr "Запуск"
+
+msgid "Deploy, SSL, tests, and support after release."
+msgstr "Развёртывание, SSL, тесты и поддержка после релиза."
+
+msgid "Can you connect Telegram/WhatsApp buttons and forms?"
+msgstr "Можете подключить кнопки Telegram/WhatsApp и формы?"
+
+msgid "Yes. We can connect forms, call buttons, and lead flows as needed."
+msgstr "Да. Мы можем подключить формы, кнопки звонка и потоки лидов по необходимости."
+
+msgid "Can I edit website content myself?"
+msgstr "Могу ли я редактировать контент сайта сам?"
+
+msgid "Yes. We build admin-friendly control for text, blog, portfolio, etc."
+msgstr "Да. Мы создаём удобное управление для текста, блога, портфолио и т.д."
+
+msgid "Do you support multi-language?"
+msgstr "Вы поддерживаете многоязычность?"
+
+msgid "Yes. Uzbek/Russian/English versions are possible."
+msgstr "Да. Возможны узбекская/русская/английская версии."
+
+msgid "Ready to launch a premium website?"
+msgstr "Готовы запустить премиум-сайт?"
+
+msgid "Tell us your goal — we'll reply with a clear plan."
+msgstr "Скажите нам вашу цель — мы ответим чётким планом."
+
+# Service SMM
+msgid "SMM & Content System | Bakhromov Group"
+msgstr "SMM и система контента | Bakhromov Group"
+
+msgid "SOCIAL MEDIA"
+msgstr "СОЦИАЛЬНЫЕ СЕТИ"
+
+msgid "We build a consistent content machine: strategy, templates, captions, publishing, and growth — so your brand looks premium every week."
+msgstr "Мы создаём последовательную машину контента: стратегия, шаблоны, подписи, публикация и рост — чтобы ваш бренд выглядел премиально каждую неделю."
+
+msgid "CONSISTENCY"
+msgstr "ПОСЛЕДОВАТЕЛЬНОСТЬ"
+
+msgid "Templates + system"
+msgstr "Шаблоны + система"
+
+msgid "STRATEGY"
+msgstr "СТРАТЕГИЯ"
+
+msgid "Clear content plan"
+msgstr "Чёткий план контента"
+
+msgid "GROWTH"
+msgstr "РОСТ"
+
+msgid "Monthly improvements"
+msgstr "Ежемесячные улучшения"
+
+msgid "Not \"random posts\" — a full system."
+msgstr "Не \"случайные посты\" — полная система."
+
+msgid "Strategy"
+msgstr "Стратегия"
+
+msgid "We define positioning, content pillars, tone, and weekly structure."
+msgstr "Мы определяем позиционирование, столпы контента, тон и еженедельную структуру."
+
+msgid "Brand positioning + audience"
+msgstr "Позиционирование бренда + аудитория"
+
+msgid "Content pillars"
+msgstr "Столпы контента"
+
+msgid "Monthly plan"
+msgstr "Ежемесячный план"
+
+msgid "Design templates"
+msgstr "Шаблоны дизайна"
+
+msgid "Premium post templates that match your website and brand."
+msgstr "Премиум шаблоны постов, которые соответствуют вашему сайту и бренду."
+
+msgid "Feed templates"
+msgstr "Шаблоны ленты"
+
+msgid "Story templates"
+msgstr "Шаблоны сторис"
+
+msgid "Highlights structure"
+msgstr "Структура актуального"
+
+msgid "Publishing & management"
+msgstr "Публикация и управление"
+
+msgid "We post, manage, and keep everything consistent."
+msgstr "Мы публикуем, управляем и поддерживаем последовательность."
+
+msgid "Posting schedule"
+msgstr "График публикаций"
+
+msgid "Captions + hashtags"
+msgstr "Подписи + хештеги"
+
+msgid "Basic communication support"
+msgstr "Базовая поддержка коммуникации"
+
+msgid "Growth"
+msgstr "Рост"
+
+msgid "We improve what works and remove what doesn't."
+msgstr "Мы улучшаем то, что работает, и убираем то, что нет."
+
+msgid "Monthly performance review"
+msgstr "Ежемесячный обзор производительности"
+
+msgid "Improve content based on results"
+msgstr "Улучшаем контент на основе результатов"
+
+msgid "Growth recommendations"
+msgstr "Рекомендации по росту"
+
+msgid "How we run SMM"
+msgstr "Как мы ведём SMM"
+
+msgid "Clear workflow — professional result."
+msgstr "Чёткий рабочий процесс — профессиональный результат."
+
+msgid "Audit"
+msgstr "Аудит"
+
+msgid "We review your brand, competitors, and content level."
+msgstr "Мы проверяем ваш бренд, конкурентов и уровень контента."
+
+msgid "System"
+msgstr "Система"
+
+msgid "Templates, plan, content rules, and posting rhythm."
+msgstr "Шаблоны, план, правила контента и ритм публикаций."
+
+msgid "Execute"
+msgstr "Выполнение"
+
+msgid "Design + captions + publishing + consistency."
+msgstr "Дизайн + подписи + публикация + последовательность."
+
+msgid "Improve"
+msgstr "Улучшение"
+
+msgid "Monthly review and upgrades for growth."
+msgstr "Ежемесячный обзор и улучшения для роста."
+
+msgid "Do you work with Instagram + Telegram together?"
+msgstr "Вы работаете с Instagram + Telegram вместе?"
+
+msgid "Yes. We can manage multiple platforms under one strategy."
+msgstr "Да. Мы можем управлять несколькими платформами под одной стратегией."
+
+msgid "Do you create photos/videos?"
+msgstr "Вы создаёте фото/видео?"
+
+msgid "We can support content creation depending on your plan and resources."
+msgstr "Мы можем поддержать создание контента в зависимости от вашего плана и ресурсов."
+
+msgid "Can you match style with the website?"
+msgstr "Можете подобрать стиль к сайту?"
+
+msgid "Yes — that's our advantage: brand consistency across everything."
+msgstr "Да — это наше преимущество: единообразие бренда во всём."
+
+msgid "Want a premium content system?"
+msgstr "Хотите премиальную систему контента?"
+
+msgid "Tell us your niche — we'll propose a plan."
+msgstr "Скажите нам вашу нишу — мы предложим план."
+
+# Service E-commerce
+msgid "Uzum & Yandex Market | Bakhromov Group"
+msgstr "Uzum и Yandex Market | Bakhromov Group"
+
+msgid "E-COMMERCE"
+msgstr "ЭЛЕКТРОННАЯ КОММЕРЦИЯ"
+
+msgid "We build your marketplace system: seller setup, product cards, media, titles, descriptions, and ongoing management — so you sell professionally."
+msgstr "Мы создаём вашу систему маркетплейса: настройка продавца, карточки товаров, медиа, заголовки, описания и постоянное управление — чтобы вы продавали профессионально."
+
+msgid "SETUP"
+msgstr "НАСТРОЙКА"
+
+msgid "Account + structure"
+msgstr "Аккаунт + структура"
+
+msgid "CARDS"
+msgstr "КАРТОЧКИ"
+
+msgid "Premium listings"
+msgstr "Премиум-листинги"
+
+msgid "ADS"
+msgstr "РЕКЛАМА"
+
+msgid "Growth support"
+msgstr "Поддержка роста"
+
+msgid "A marketplace system, not \"just uploads\"."
+msgstr "Система маркетплейса, а не \"просто загрузки\"."
+
+msgid "Seller setup"
+msgstr "Настройка продавца"
+
+msgid "We help with account structure, categories, and readiness."
+msgstr "Мы помогаем со структурой аккаунта, категориями и готовностью."
+
+msgid "Seller profile setup"
+msgstr "Настройка профиля продавца"
+
+msgid "Category structure"
+msgstr "Структура категорий"
+
+msgid "Logistics basics preparation"
+msgstr "Подготовка основ логистики"
+
+msgid "Product cards"
+msgstr "Карточки товаров"
+
+msgid "Professional product titles, descriptions, and visuals."
+msgstr "Профессиональные заголовки товаров, описания и визуалы."
+
+msgid "SEO-friendly titles"
+msgstr "SEO-дружественные заголовки"
+
+msgid "Clean descriptions"
+msgstr "Чистые описания"
+
+msgid "Media guidance"
+msgstr "Руководство по медиа"
+
+msgid "Uploads & organization"
+msgstr "Загрузки и организация"
+
+msgid "We organize the catalog so it's easy to scale."
+msgstr "Мы организуем каталог так, чтобы его было легко масштабировать."
+
+msgid "Bulk uploading support"
+msgstr "Поддержка массовой загрузки"
+
+msgid "Attribute/variant structure"
+msgstr "Структура атрибутов/вариантов"
+
+msgid "Clean product grouping"
+msgstr "Чистая группировка товаров"
+
+msgid "We help improve results after launch."
+msgstr "Мы помогаем улучшить результаты после запуска."
+
+msgid "Product optimization"
+msgstr "Оптимизация товаров"
+
+msgid "Advertising recommendations"
+msgstr "Рекомендации по рекламе"
+
+msgid "Clear steps for stable marketplace sales."
+msgstr "Чёткие шаги для стабильных продаж на маркетплейсе."
+
+msgid "We check your product line, competitors, and pricing position."
+msgstr "Мы проверяем вашу линейку товаров, конкурентов и ценовую позицию."
+
+msgid "Setup"
+msgstr "Настройка"
+
+msgid "Seller structure, categories, and readiness to upload."
+msgstr "Структура продавца, категории и готовность к загрузке."
+
+msgid "Cards"
+msgstr "Карточки"
+
+msgid "Titles, descriptions, media, and clean catalog organization."
+msgstr "Заголовки, описания, медиа и чистая организация каталога."
+
+msgid "Optimization and growth recommendations after launch."
+msgstr "Оптимизация и рекомендации по росту после запуска."
+
+msgid "Do you manage both Uzum and Yandex?"
+msgstr "Вы управляете и Uzum, и Yandex?"
+
+msgid "Yes, we can set up and support both marketplaces."
+msgstr "Да, мы можем настроить и поддерживать оба маркетплейса."
+
+msgid "Do you write titles and descriptions?"
+msgstr "Вы пишете заголовки и описания?"
+
+msgid "Yes — we optimize listings for clarity and conversion."
+msgstr "Да — мы оптимизируем листинги для ясности и конверсий."
+
+msgid "Can you help with advertising?"
+msgstr "Можете помочь с рекламой?"
+
+msgid "Yes — we can recommend and support ad setup depending on your plan."
+msgstr "Да — мы можем рекомендовать и поддерживать настройку рекламы в зависимости от вашего плана."
+
+msgid "Ready to sell on marketplaces?"
+msgstr "Готовы продавать на маркетплейсах?"
+
+msgid "Tell us your product category — we'll propose a plan."
+msgstr "Скажите нам вашу категорию товаров — мы предложим план."
+
+# Service Apps
+msgid "Business Apps & Tools | Bakhromov Group"
+msgstr "Бизнес-приложения и инструменты | Bakhromov Group"
+
+msgid "APPS & TOOLS"
+msgstr "ПРИЛОЖЕНИЯ И ИНСТРУМЕНТЫ"
+
+msgid "We build custom web tools: dashboards, portals, calculators, internal systems — to automate workflow and reduce manual work."
+msgstr "Мы создаём кастомные веб-инструменты: дашборды, порталы, калькуляторы, внутренние системы — для автоматизации рабочего процесса и сокращения ручной работы."
+
+msgid "AUTOMATE"
+msgstr "АВТОМАТИЗАЦИЯ"
+
+msgid "Less manual work"
+msgstr "Меньше ручной работы"
+
+msgid "Dashboards & admin"
+msgstr "Дашборды и админ"
+
+msgid "SCALE"
+msgstr "МАСШТАБ"
+
+msgid "Future-ready structure"
+msgstr "Структура, готовая к будущему"
+
+msgid "Systems built around your workflow."
+msgstr "Системы, построенные под ваш рабочий процесс."
+
+msgid "Requirements & UX"
+msgstr "Требования и UX"
+
+msgid "We analyze your process and design the right tool."
+msgstr "Мы анализируем ваш процесс и проектируем правильный инструмент."
+
+msgid "Workflow mapping"
+msgstr "Картирование рабочего процесса"
+
+msgid "Roles & permissions"
+msgstr "Роли и разрешения"
+
+msgid "UI/UX wireframe direction"
+msgstr "Направление wireframe UI/UX"
+
+msgid "Development"
+msgstr "Разработка"
+
+msgid "Clean backend and frontend structure for long-term use."
+msgstr "Чистая backend и frontend структура для долгосрочного использования."
+
+msgid "Django apps + database"
+msgstr "Django-приложения + база данных"

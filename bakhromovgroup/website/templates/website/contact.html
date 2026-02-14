@@ -1,0 +1,181 @@
+{% extends "website/base.html" %}
+{% load static %}
+{% load i18n %}
+
+{% block title %}{% trans "Contact | Bakhromov Group" %}{% endblock %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="{% static 'website/css/contact.css' %}">
+{% endblock %}
+
+{% block content %}
+
+<!-- HERO (NAVY) -->
+<section class="contact-hero">
+  <div class="container contact-hero-inner">
+    <div class="hero-left">
+      <h1 class="hero-title title-underline">{% trans "Contact" %}</h1>
+      <p class="hero-sub">
+        {% trans "Tell us what you need — website, SMM, e-commerce, automation or accounting. We'll reply with a clear plan and next steps." %}
+      </p>
+
+      <div class="hero-badges">
+        <div class="badge">{% trans "Fast response" %}</div>
+        <div class="badge">{% trans "Professional team" %}</div>
+        <div class="badge">{% trans "Uzbek / Russian / English" %}</div>
+      </div>
+    </div>
+
+    <!-- ANIMATION WITHOUT GLASS BACKGROUND -->
+    <div class="hero-illustration" aria-hidden="true">
+      <lottie-player 
+        src="{% static 'website/animations/contact-form.json' %}" 
+        background="transparent" 
+        speed="1" 
+        style="width: 100%; max-width: 650px; height: 500px; object-fit: contain; transform: scale(1.15);" 
+        loop 
+        autoplay>
+      </lottie-player>
+    </div>
+  </div>
+</section>
+
+<!-- MAIN (LIGHT GRAY) -->
+<section class="section light">
+  <div class="container contact-grid">
+
+    <div class="contact-form-card reveal">
+      <h2 class="section-title title-underline">{% trans "Send a message" %}</h2>
+      <p class="section-sub">
+        {% trans "We'll review your request and reply with a clear plan." %}
+      </p>
+
+      <!-- Django messages -->
+      {% if messages %}
+        <div class="alerts">
+          {% for m in messages %}
+            <div class="alert {% if m.tags %}{{ m.tags }}{% endif %}">{{ m }}</div>
+          {% endfor %}
+        </div>
+      {% endif %}
+
+      <form method="post" class="contact-form" novalidate>
+        {% csrf_token %}
+
+        <!-- honeypot (hidden) -->
+        <input type="text" name="website" class="hp" tabindex="-1" autocomplete="off">
+
+        <div class="form-row">
+          <div class="field">
+            <label>{% trans "Full name" %} *</label>
+            <input type="text" name="full_name" placeholder="{% trans 'Your name' %}" required>
+          </div>
+          <div class="field">
+            <label>{% trans "Email" %} *</label>
+            <input type="email" name="email" placeholder="you@email.com" required>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="field">
+            <label>{% trans "Phone" %}</label>
+            <input type="text" name="phone" placeholder="+998 ...">
+          </div>
+          <div class="field">
+            <label>{% trans "Subject" %}</label>
+            <input type="text" name="subject" placeholder="{% trans 'Website / SMM / Bot / Accounting' %}">
+          </div>
+        </div>
+
+        <div class="field">
+          <label>{% trans "Message" %} *</label>
+          <textarea name="message" rows="6" placeholder="{% trans 'Tell us about your project...' %}" required></textarea>
+        </div>
+
+        <button class="btn-gold" type="submit">{% trans "Send message" %}</button>
+
+        <p class="form-note">
+          {% trans "By sending this form you agree we can contact you back." %}
+        </p>
+      </form>
+    </div>
+
+    <aside class="contact-info reveal">
+      <div class="info-card">
+        <h3 class="info-title title-underline">{% trans "Contact details" %}</h3>
+
+        <div class="info-item">
+          <span class="info-label">{% trans "Phone" %}</span>
+          <span class="info-value">+998 90 671 12 20</span>
+        </div>
+
+        <div class="info-item">
+          <span class="info-label">{% trans "Email" %}</span>
+          <span class="info-value">info@bakhromovgroup.uz</span>
+        </div>
+
+        <div class="info-item">
+          <span class="info-label">{% trans "Location" %}</span>
+          <span class="info-value">{% trans "Uzbekistan" %}</span>
+        </div>
+
+        <div class="info-mini">
+          <div class="mini">
+            <div class="mini-title">{% trans "Response time" %}</div>
+            <div class="mini-text">{% trans "Usually within 24 hours" %}</div>
+          </div>
+          <div class="mini">
+            <div class="mini-title">{% trans "Working style" %}</div>
+            <div class="mini-text">{% trans "Plan → Build → Support" %}</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="faq-card">
+        <h3 class="info-title title-underline">{% trans "FAQ" %}</h3>
+
+        <details>
+          <summary>{% trans "Do you share pricing on the website?" %}</summary>
+          <p>{% trans "We share pricing after a short call or message, because every project scope is different." %}</p>
+        </details>
+
+        <details>
+          <summary>{% trans "Can you manage everything end-to-end?" %}</summary>
+          <p>{% trans "Yes — development, content creation, SMM, marketplace setup, and documentation support." %}</p>
+        </details>
+
+        <details>
+          <summary>{% trans "Do you provide support after launch?" %}</summary>
+          <p>{% trans "Yes, we can maintain and improve your website/app after release." %}</p>
+        </details>
+      </div>
+    </aside>
+
+  </div>
+</section>
+
+<!-- CTA (NAVY) -->
+<section class="section navy contact-cta">
+  <div class="container cta-inner reveal">
+    <div class="cta-left">
+      <h2 class="cta-title title-underline">{% trans "Let's work together" %}</h2>
+      <p class="cta-sub">
+        {% trans "Send your idea now — we will come back with a clear plan and next steps." %}
+      </p>
+    </div>
+
+    <div class="cta-right">
+      <a class="btn-outline" href="{% url 'contact' %}#form">{% trans "Book a free consultation" %}</a>
+    </div>
+  </div>
+</section>
+
+<script>
+  const els = document.querySelectorAll('.reveal');
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('in'); });
+  }, { threshold: 0.12 });
+  els.forEach(el => io.observe(el));
+</script>
+
+{% endblock %}

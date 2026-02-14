@@ -1,0 +1,138 @@
+{% extends "website/base.html" %}
+{% load static %}
+{% load i18n %}
+
+{% block title %}{% trans "Business Apps & Tools | Bakhromov Group" %}{% endblock %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="{% static 'website/css/service_detail.css' %}">
+{% endblock %}
+
+{% block content %}
+
+<section class="sd-hero dark">
+  <div class="container sd-hero-inner">
+
+    <div>
+      <p class="eyebrow">{% trans "APPS & TOOLS" %}</p>
+      <h1 class="sd-title title-underline">{% trans "Business Apps & Automation" %}</h1>
+      <p class="sd-sub">
+        {% trans "We build custom web tools: dashboards, portals, calculators, internal systems — to automate workflow and reduce manual work." %}
+      </p>
+
+      <div class="about-actions">
+        <a class="btn-primary" href="{% url 'contact' %}">{% trans "Book a free consultation" %}</a>
+        <a class="btn-outline" href="{% url 'services' %}">{% trans "Back to services" %}</a>
+      </div>
+
+      <div class="sd-kpis">
+        <div class="sd-kpi"><strong>{% trans "AUTOMATE" %}</strong><span>{% trans "Less manual work" %}</span></div>
+        <div class="sd-kpi"><strong>{% trans "CONTROL" %}</strong><span>{% trans "Dashboards & admin" %}</span></div>
+        <div class="sd-kpi"><strong>{% trans "SCALE" %}</strong><span>{% trans "Future-ready structure" %}</span></div>
+      </div>
+    </div>
+
+    <div class="sd-hero-media">
+      <lottie-player 
+        src="{% static 'website/animations/service-apps.json' %}" 
+        background="transparent" 
+        speed="1" 
+        style="width: 100%; height: 400px; object-fit: contain; transform: scale(1.15);" 
+        loop 
+        autoplay>
+      </lottie-player>
+    </div>
+
+  </div>
+</section>
+
+<section class="section gray">
+  <div class="container">
+    <h2 class="section-title title-underline">{% trans "What's included" %}</h2>
+    <p class="section-sub">{% trans "Systems built around your workflow." %}</p>
+
+    <div class="sd-grid">
+      <div class="sd-block">
+        <h3 class="title-underline">{% trans "Requirements & UX" %}</h3>
+        <p>{% trans "We analyze your process and design the right tool." %}</p>
+        <ul class="sd-list">
+          <li>{% trans "Workflow mapping" %}</li>
+          <li>{% trans "Roles & permissions" %}</li>
+          <li>{% trans "UI/UX wireframe direction" %}</li>
+        </ul>
+      </div>
+
+      <div class="sd-block">
+        <h3 class="title-underline">{% trans "Development" %}</h3>
+        <p>{% trans "Clean backend and frontend structure for long-term use." %}</p>
+        <ul class="sd-list">
+          <li>{% trans "Django apps + database" %}</li>
+          <li>{% trans "Admin panels" %}</li>
+          <li>{% trans "Secure authentication" %}</li>
+        </ul>
+      </div>
+
+      <div class="sd-block">
+        <h3 class="title-underline">{% trans "Automation & integrations" %}</h3>
+        <p>{% trans "Connect tools to messaging and systems when needed." %}</p>
+        <ul class="sd-list">
+          <li>{% trans "Telegram notifications" %}</li>
+          <li>{% trans "Reports & exports" %}</li>
+          <li>{% trans "Integrations (when needed)" %}</li>
+        </ul>
+      </div>
+
+      <div class="sd-block">
+        <h3 class="title-underline">{% trans "Support & scaling" %}</h3>
+        <p>{% trans "We expand your system as the business grows." %}</p>
+        <ul class="sd-list">
+          <li>{% trans "New features" %}</li>
+          <li>{% trans "Performance optimization" %}</li>
+          <li>{% trans "Maintenance" %}</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section dark sd-navy">
+  <div class="container">
+    <h2 class="section-title title-underline">{% trans "How we build tools" %}</h2>
+    <p class="section-sub sd-sub-light">{% trans "Clean plan → stable system." %}</p>
+
+    <div class="steps-grid">
+      <div class="glass-mini"><div class="step-num">01</div><h3 class="title-underline">{% trans "Discovery" %}</h3><p>{% trans "We define what to automate and who will use it." %}</p></div>
+      <div class="glass-mini"><div class="step-num">02</div><h3 class="title-underline">{% trans "Design" %}</h3><p>{% trans "UX structure, screens, roles, and permissions." %}</p></div>
+      <div class="glass-mini"><div class="step-num">03</div><h3 class="title-underline">{% trans "Build" %}</h3><p>{% trans "Django + database + UI + testing." %}</p></div>
+      <div class="glass-mini"><div class="step-num">04</div><h3 class="title-underline">{% trans "Improve" %}</h3><p>{% trans "Support, new features, scaling." %}</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section light">
+  <div class="container">
+    <h2 class="section-title title-underline">{% trans "FAQ" %}</h2>
+    <div class="sd-faq">
+      <details><summary>{% trans "Can you build a CRM-like system?" %}</summary><p>{% trans "Yes. We can build internal tools with roles, dashboards, and pipelines." %}</p></details>
+      <details><summary>{% trans "Can the app send Telegram notifications?" %}</summary><p>{% trans "Yes — this is a common feature we build." %}</p></details>
+      <details><summary>{% trans "Can you deploy it for our team?" %}</summary><p>{% trans "Yes. We deploy and support secure access and updates." %}</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="section dark sd-navy">
+  <div class="container">
+    <div class="cta-navy">
+      <div class="cta-navy-left">
+        <h2 class="title-underline">{% trans "Want to automate your operations?" %}</h2>
+        <p class="sd-sub-light">{% trans "Tell us your workflow — we'll suggest a system." %}</p>
+      </div>
+      <div class="cta-navy-right">
+        <a class="btn-primary" href="{% url 'contact' %}">{% trans "Contact us" %}</a>
+        <a class="btn-outline" href="{% url 'portfolio' %}">{% trans "Explore portfolio" %}</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+{% endblock %}

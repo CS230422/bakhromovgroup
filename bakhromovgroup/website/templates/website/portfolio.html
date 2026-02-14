@@ -1,0 +1,112 @@
+{% extends "website/base.html" %}
+{% load static %}
+{% load i18n %}
+
+{% block title %}{% trans "Portfolio | Bakhromov Group" %}{% endblock %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="{% static 'website/css/portfolio.css' %}">
+<link rel="stylesheet" href="{% static 'website/css/home.css' %}">
+{% endblock %}
+
+{% block content %}
+
+<section class="pf-hero dark">
+  <div class="container pf-hero-inner">
+    <div>
+      <p class="eyebrow">{% trans "PORTFOLIO" %}</p>
+      <h1 class="pf-title title-underline">{% trans "Where our work lives" %}</h1>
+      <p class="pf-sub">
+        {% trans "Real projects we've built for clients across websites, social media, e-commerce, apps, bots, and accounting services." %}
+      </p>
+
+      <div class="about-actions">
+        <a class="btn-primary" href="{% url 'contact' %}">{% trans "Book a free consultation" %}</a>
+        <a class="btn-outline" href="{% url 'services' %}">{% trans "View services" %}</a>
+      </div>
+    </div>
+
+    <!-- ANIMATION REPLACES CARD -->
+    <div class="pf-hero-media">
+      <lottie-player 
+        src="{% static 'website/animations/portfolio-showcase.json' %}" 
+        background="transparent" 
+        speed="1" 
+        style="width: 100%; max-width: 600px; height: 475px; object-fit: contain;" 
+        loop 
+        autoplay>
+      </lottie-player>
+    </div>
+  </div>
+</section>
+
+<!-- PORTFOLIO PROJECTS SECTION -->
+<section class="section gray">
+  <div class="container">
+    <h2 class="section-title title-underline">{% trans "Our Projects" %}</h2>
+    <p class="section-sub">
+      {% trans "Real brands and businesses we've worked with, grouped by service category." %}
+    </p>
+
+    {% if brand_groups %}
+    <div class="brand-groups">
+      {% for group in brand_groups %}
+      <div class="brand-group">
+        <div class="brand-group-header">
+          <h3 class="brand-group-title title-underline">{{ group.label }}</h3>
+          <span class="brand-group-meta">
+            {{ group.items|length }} {% trans "project" %}{{ group.items|pluralize }}
+          </span>
+        </div>
+
+        <div class="brand-row">
+          {% for brand in group.items %}
+          <a href="{{ brand.website_url }}" class="brand-badge"
+             target="_blank" rel="noopener">
+            {% if brand.logo %}
+            <img src="{{ brand.logo.url }}" alt="{{ brand.name }}">
+            {% endif %}
+          </a>
+          {% endfor %}
+        </div>
+      </div>
+      {% endfor %}
+    </div>
+    {% else %}
+    <div class="pf-placeholder">
+      <div class="pf-box">
+        <h3 class="title-underline">{% trans "No projects yet" %}</h3>
+        <p>
+          {% trans "Projects will appear here once added through the Django admin panel." %}
+        </p>
+        <p style="margin-top: 1rem;">
+          <strong>{% trans "How to add projects:" %}</strong><br>
+          {% trans "1. Go to" %} <code>/admin/</code><br>
+          {% trans "2. Click on \"Brand projects\"" %}<br>
+          {% trans "3. Click \"Add Brand Project\"" %}<br>
+          {% trans "4. Upload logo, add name, website URL, and select category" %}<br>
+          {% trans "5. Check \"Is active\" and save" %}
+        </p>
+      </div>
+    </div>
+    {% endif %}
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="section dark pf-navy">
+  <div class="container">
+    <div class="cta-navy">
+      <div class="cta-navy-left">
+        <h2 class="title-underline">{% trans "Want to be featured here?" %}</h2>
+        <p class="pf-sub-light">{% trans "Let's build something premium for your business." %}</p>
+      </div>
+      <div class="cta-navy-right">
+        <a class="btn-primary" href="{% url 'contact' %}">{% trans "Contact us" %}</a>
+        <a class="btn-outline" href="{% url 'services' %}">{% trans "Explore services" %}</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+{% endblock %}

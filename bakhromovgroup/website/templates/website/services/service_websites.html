@@ -1,0 +1,165 @@
+{% extends "website/base.html" %}
+{% load static %}
+{% load i18n %}
+
+{% block title %}{% trans "Website Development | Bakhromov Group" %}{% endblock %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="{% static 'website/css/service_detail.css' %}">
+{% endblock %}
+
+{% block content %}
+
+<section class="sd-hero dark">
+  <div class="container sd-hero-inner">
+
+    <div>
+      <p class="eyebrow">{% trans "WEBSITES" %}</p>
+
+      <h1 class="sd-title title-underline">{% trans "Website Development" %}</h1>
+
+      <p class="sd-sub">
+        {% trans "Premium landing pages, corporate websites, and online shops built on Django — fast, secure, and easy to manage from admin." %}
+      </p>
+
+      <div class="about-actions">
+        <a class="btn-primary" href="{% url 'contact' %}">{% trans "Book a free consultation" %}</a>
+        <a class="btn-outline" href="{% url 'services' %}">{% trans "Back to services" %}</a>
+      </div>
+
+      <div class="sd-kpis">
+        <div class="sd-kpi"><strong>{% trans "SPEED" %}</strong><span>{% trans "Fast load + clean code" %}</span></div>
+        <div class="sd-kpi"><strong>{% trans "CONTROL" %}</strong><span>{% trans "Edit content in admin" %}</span></div>
+        <div class="sd-kpi"><strong>{% trans "SECURITY" %}</strong><span>{% trans "SSL + best practices" %}</span></div>
+      </div>
+    </div>
+
+    <div class="sd-hero-media">
+      <lottie-player 
+        src="{% static 'website/animations/service-websites.json' %}" 
+        background="transparent" 
+        speed="1" 
+        style="width: 100%; height: 400px; object-fit: contain;" 
+        loop 
+        autoplay>
+      </lottie-player>
+    </div>
+
+  </div>
+</section>
+
+<section class="section gray">
+  <div class="container">
+    <h2 class="section-title title-underline">{% trans "What's included" %}</h2>
+    <p class="section-sub">{% trans "A complete website system — not only design." %}</p>
+
+    <div class="sd-grid">
+      <div class="sd-block">
+        <h3 class="title-underline">{% trans "Design & UI" %}</h3>
+        <p>{% trans "Modern layout, premium visuals, mobile-first design, and brand consistency." %}</p>
+        <ul class="sd-list">
+          <li>{% trans "Homepage + internal pages" %}</li>
+          <li>{% trans "CTA structure and conversion logic" %}</li>
+          <li>{% trans "Responsive design for phones/tablets" %}</li>
+        </ul>
+      </div>
+
+      <div class="sd-block">
+        <h3 class="title-underline">{% trans "Development (Django)" %}</h3>
+        <p>{% trans "Clean architecture, admin panel, and scalable features." %}</p>
+        <ul class="sd-list">
+          <li>{% trans "Django backend + templates" %}</li>
+          <li>{% trans "Admin content control" %}</li>
+          <li>{% trans "Forms, SEO basics, analytics readiness" %}</li>
+        </ul>
+      </div>
+
+      <div class="sd-block">
+        <h3 class="title-underline">{% trans "Launch & performance" %}</h3>
+        <p>{% trans "We deploy and make sure everything works reliably." %}</p>
+        <ul class="sd-list">
+          <li>{% trans "Domain setup + hosting" %}</li>
+          <li>{% trans "SSL (HTTPS) + security config" %}</li>
+          <li>{% trans "Speed optimization + caching" %}</li>
+        </ul>
+      </div>
+
+      <div class="sd-block">
+        <h3 class="title-underline">{% trans "Support" %}</h3>
+        <p>{% trans "After launch, we keep improving your system." %}</p>
+        <ul class="sd-list">
+          <li>{% trans "Edits & improvements" %}</li>
+          <li>{% trans "New sections/features" %}</li>
+          <li>{% trans "Monthly support options" %}</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section dark sd-navy">
+  <div class="container">
+    <h2 class="section-title title-underline">{% trans "How we build your website" %}</h2>
+    <p class="section-sub sd-sub-light">{% trans "Clear steps — predictable result." %}</p>
+
+    <div class="steps-grid">
+      <div class="glass-mini">
+        <div class="step-num">01</div>
+        <h3 class="title-underline">{% trans "Discovery" %}</h3>
+        <p>{% trans "Goal, audience, competitors, content and requirements." %}</p>
+      </div>
+      <div class="glass-mini">
+        <div class="step-num">02</div>
+        <h3 class="title-underline">{% trans "Design" %}</h3>
+        <p>{% trans "Hero, sections, UI, and premium visual direction." %}</p>
+      </div>
+      <div class="glass-mini">
+        <div class="step-num">03</div>
+        <h3 class="title-underline">{% trans "Build" %}</h3>
+        <p>{% trans "Django + admin + clean frontend + responsive testing." %}</p>
+      </div>
+      <div class="glass-mini">
+        <div class="step-num">04</div>
+        <h3 class="title-underline">{% trans "Launch" %}</h3>
+        <p>{% trans "Deploy, SSL, tests, and support after release." %}</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section light">
+  <div class="container">
+    <h2 class="section-title title-underline">{% trans "FAQ" %}</h2>
+    <div class="sd-faq">
+      <details>
+        <summary>{% trans "Can you connect Telegram/WhatsApp buttons and forms?" %}</summary>
+        <p>{% trans "Yes. We can connect forms, call buttons, and lead flows as needed." %}</p>
+      </details>
+      <details>
+        <summary>{% trans "Can I edit website content myself?" %}</summary>
+        <p>{% trans "Yes. We build admin-friendly control for text, blog, portfolio, etc." %}</p>
+      </details>
+      <details>
+        <summary>{% trans "Do you support multi-language?" %}</summary>
+        <p>{% trans "Yes. Uzbek/Russian/English versions are possible." %}</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="section dark sd-navy">
+  <div class="container">
+    <div class="cta-navy">
+      <div class="cta-navy-left">
+        <h2 class="title-underline">{% trans "Ready to launch a premium website?" %}</h2>
+        <p class="sd-sub-light">{% trans "Tell us your goal — we'll reply with a clear plan." %}</p>
+      </div>
+      <div class="cta-navy-right">
+        <a class="btn-primary" href="{% url 'contact' %}">{% trans "Contact us" %}</a>
+        <a class="btn-outline" href="{% url 'portfolio' %}">{% trans "Explore portfolio" %}</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+{% endblock %}

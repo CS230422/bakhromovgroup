@@ -1,0 +1,397 @@
+{% extends "website/base.html" %}
+{% load static %}
+{% load i18n %}
+
+{% block title %}{% trans "Services | Bakhromov Group" %}{% endblock %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="{% static 'website/css/services.css' %}">
+{% endblock %}
+
+{% block content %}
+
+<!-- HERO (NAVY) -->
+<section class="services-hero dark">
+  <div class="container services-hero-inner">
+
+    <div class="services-hero-left">
+      <p class="eyebrow">{% trans "SERVICES" %}</p>
+
+      <h1 class="services-title title-underline">
+        {% trans "Full digital support for businesses in Uzbekistan" %}
+      </h1>
+
+      <p class="services-sub">
+        {% trans "We don't just \"make a website\". We build your full digital system: premium design, development, sales channels, automation, and support — so your business looks strong and grows faster." %}
+      </p>
+
+      <div class="about-actions">
+        <a class="btn-primary" href="{% url 'contact' %}">{% trans "Book a free consultation" %}</a>
+        <a class="btn-outline" href="#service-cards">{% trans "Explore services" %}</a>
+      </div>
+
+      <div class="services-trust">
+        <div class="trust-item">
+          <span class="trust-num">01</span>
+          <span class="trust-text">{% trans "Premium design + modern UI" %}</span>
+        </div>
+        <div class="trust-item">
+          <span class="trust-num">02</span>
+          <span class="trust-text">{% trans "Django development + admin control" %}</span>
+        </div>
+        <div class="trust-item">
+          <span class="trust-num">03</span>
+          <span class="trust-text">{% trans "Long-term support & growth" %}</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="services-hero-right">
+      <div class="glass-card">
+        <p class="glass-pill">{% trans "WHAT YOU GET" %}</p>
+        <h3 class="glass-title title-underline">{% trans "A complete digital system" %}</h3>
+        <p class="glass-text">
+          {% trans "We connect brand, website, content, marketplaces, and automation so everything works together." %}
+        </p>
+        <ul class="glass-list">
+          <li>{% trans "Clear plan + timeline + responsibility" %}</li>
+          <li>{% trans "Fast communication and weekly updates" %}</li>
+          <li>{% trans "Admin-friendly system (edit without code)" %}</li>
+          <li>{% trans "Deployment + SSL + technical support" %}</li>
+        </ul>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- SERVICE CARDS (LIGHT) -->
+<section class="section gray" id="service-cards">
+  <div class="container">
+
+    <h2 class="section-title title-underline">{% trans "Our core services" %}</h2>
+    <p class="section-sub">
+      {% trans "Each service has a dedicated specialist — but you communicate with one group. Choose a direction and see what's included." %}
+    </p>
+
+    <div class="service-grid">
+
+      <!-- 1. Websites -->
+      <a class="service-card sc-web" href="{% url 'service_websites' %}">
+        <div class="service-card-overlay"></div>
+        <div class="service-card-content">
+          <div class="service-media">
+            <lottie-player 
+              src="{% static 'website/animations/service-websites.json' %}" 
+              background="transparent" 
+              speed="1" 
+              style="width: 100%; height: 200px; object-fit: contain;" 
+              loop 
+              autoplay>
+            </lottie-player>
+          </div>
+          <h3 class="service-card-title">{% trans "Website Development" %}</h3>
+          <p class="service-card-text">
+            {% trans "Premium landing pages, corporate websites, and online shops — fast, clean, and scalable." %}
+          </p>
+          <span class="service-link">{% trans "Open details" %} <span class="arrow">→</span></span>
+        </div>
+      </a>
+
+      <!-- 2. SMM -->
+      <a class="service-card sc-smm" href="{% url 'service_smm' %}">
+        <div class="service-card-overlay"></div>
+        <div class="service-card-content">
+          <lottie-player 
+            src="{% static 'website/animations/service-smm.json' %}" 
+            background="transparent" 
+            speed="1" 
+            style="width: 100%; height: 200px; object-fit: contain; transform: scale(1.1);" 
+            loop 
+            autoplay>
+          </lottie-player>
+
+          <h3 class="service-card-title">{% trans "SMM & Content System" %}</h3>
+          <p class="service-card-text">
+            {% trans "Strategy, templates, captions, publishing, growth — Instagram / Telegram / LinkedIn." %}
+          </p>
+          <span class="service-link">{% trans "Open details" %} <span class="arrow">→</span></span>
+        </div>
+      </a>
+
+      <!-- 3. E-commerce -->
+      <a class="service-card sc-ecom" href="{% url 'service_ecommerce' %}">
+        <div class="service-card-overlay"></div>
+        <div class="service-card-content">
+          <lottie-player 
+            src="{% static 'website/animations/service-ecommerce.json' %}" 
+            background="transparent" 
+            speed="1" 
+            style="width: 100%; height: 200px; object-fit: contain;" 
+            loop 
+            autoplay>
+          </lottie-player>
+
+          <h3 class="service-card-title">{% trans "Uzum & Yandex Market Setup" %}</h3>
+          <p class="service-card-text">
+            {% trans "Seller account setup, product cards, titles, media, ads, and full marketplace management." %}
+          </p>
+          <span class="service-link">{% trans "Open details" %} <span class="arrow">→</span></span>
+        </div>
+      </a>
+
+      <!-- 4. Apps -->
+      <a class="service-card sc-apps" href="{% url 'service_apps' %}">
+        <div class="service-card-overlay"></div>
+        <div class="service-card-content">
+          <lottie-player 
+            src="{% static 'website/animations/service-apps.json' %}" 
+            background="transparent" 
+            speed="1" 
+            style="width: 100%; height: 200px; object-fit: contain; transform: scale(1.15);" 
+            loop 
+            autoplay>
+          </lottie-player>
+
+          <h3 class="service-card-title">{% trans "Business Apps & Automation" %}</h3>
+          <p class="service-card-text">
+            {% trans "Internal dashboards, CRM-like tools, calculators, portals — built around your workflow." %}
+          </p>
+          <span class="service-link">{% trans "Open details" %} <span class="arrow">→</span></span>
+        </div>
+      </a>
+
+      <!-- 5. Telegram Bots -->
+      <a class="service-card sc-bots" href="{% url 'service_tg_bots' %}">
+        <div class="service-card-overlay"></div>
+        <div class="service-card-content">
+          <lottie-player 
+            src="{% static 'website/animations/service-bots.json' %}" 
+            background="transparent" 
+            speed="1" 
+            style="width: 100%; height: 200px; object-fit: contain; transform: scale(1.2);" 
+            loop 
+            autoplay>
+          </lottie-player>
+
+          <h3 class="service-card-title">{% trans "Telegram Bots & Systems" %}</h3>
+          <p class="service-card-text">
+            {% trans "Orders, support, CRM integration, auto replies, payments, and smart customer flows." %}
+          </p>
+          <span class="service-link">{% trans "Open details" %} <span class="arrow">→</span></span>
+        </div>
+      </a>
+
+      <!-- 6. Accounting -->
+      <a class="service-card sc-acc" href="{% url 'service_accounting' %}">
+        <div class="service-card-overlay"></div>
+        <div class="service-card-content">
+          <lottie-player 
+            src="{% static 'website/animations/service-accounting.json' %}" 
+            background="transparent" 
+            speed="1" 
+            style="width: 100%; height: 200px; object-fit: contain; transform: scale(1.15);" 
+            loop 
+            autoplay>
+          </lottie-player>
+
+          <h3 class="service-card-title">{% trans "Accounting Support" %}</h3>
+          <p class="service-card-text">
+            {% trans "Documentation, bookkeeping support, structure, reporting — for businesses that want control." %}
+          </p>
+          <span class="service-link">{% trans "Open details" %} <span class="arrow">→</span></span>
+        </div>
+      </a>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- WHAT WE DELIVER (LIGHT) -->
+<section class="section light">
+  <div class="container">
+    <h2 class="section-title title-underline">{% trans "What we deliver to your business" %}</h2>
+    <p class="section-sub">
+      {% trans "Not random tasks — a full system. Here's what clients usually receive." %}
+    </p>
+
+    <div class="deliver-grid">
+      <div class="deliver-item">
+        <h3 class="title-underline">{% trans "Premium brand presence" %}</h3>
+        <p>{% trans "Modern design, trust-focused UI, and consistent visuals across website + social media." %}</p>
+      </div>
+      <div class="deliver-item">
+        <h3 class="title-underline">{% trans "Admin-friendly management" %}</h3>
+        <p>{% trans "Update content from admin — no need to edit code for small changes." %}</p>
+      </div>
+      <div class="deliver-item">
+        <h3 class="title-underline">{% trans "Sales channels setup" %}</h3>
+        <p>{% trans "Marketplace readiness (Uzum/Yandex), funnels, lead forms, and conversion structure." %}</p>
+      </div>
+      <div class="deliver-item">
+        <h3 class="title-underline">{% trans "Automation & speed" %}</h3>
+        <p>{% trans "Telegram bots, integrations, auto replies, internal tools — less manual work." %}</p>
+      </div>
+      <div class="deliver-item">
+        <h3 class="title-underline">{% trans "Clear communication" %}</h3>
+        <p>{% trans "Weekly updates, transparent scope, and a plan you can approve." %}</p>
+      </div>
+      <div class="deliver-item">
+        <h3 class="title-underline">{% trans "Support after launch" %}</h3>
+        <p>{% trans "Fixes, improvements, new features — long-term partnership, not \"goodbye after delivery\"." %}</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HOW WE WORK (NAVY) -->
+<section class="section dark services-navy">
+  <div class="container">
+    <h2 class="section-title title-underline">{% trans "How we work" %}</h2>
+    <p class="section-sub services-sub-light">
+      {% trans "Simple, professional, and predictable — you always know what's happening." %}
+    </p>
+
+    <div class="steps-grid">
+      <div class="glass-mini step-mini">
+        <div class="step-num">01</div>
+        <h3 class="title-underline">{% trans "Discovery" %}</h3>
+        <p>{% trans "Goal, audience, competitors, and content collection." %}</p>
+      </div>
+      <div class="glass-mini step-mini">
+        <div class="step-num">02</div>
+        <h3 class="title-underline">{% trans "Plan" %}</h3>
+        <p>{% trans "Structure, timeline, responsibilities, and clear proposal." %}</p>
+      </div>
+      <div class="glass-mini step-mini">
+        <div class="step-num">03</div>
+        <h3 class="title-underline">{% trans "Build" %}</h3>
+        <p>{% trans "Design + development + iterations with regular updates." %}</p>
+      </div>
+      <div class="glass-mini step-mini">
+        <div class="step-num">04</div>
+        <h3 class="title-underline">{% trans "Launch & support" %}</h3>
+        <p>{% trans "Deploy, test, and support improvements after launch." %}</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PACKAGES (LIGHT) -->
+<section class="section gray">
+  <div class="container">
+    <h2 class="section-title title-underline">{% trans "What most companies need" %}</h2>
+    <p class="section-sub">
+      {% trans "Choose a direction — we'll build the right combination for your business." %}
+    </p>
+
+    <div class="packages-grid">
+      <div class="card package-card">
+        <p class="card-pill">{% trans "START" %}</p>
+        <h3 class="card-title title-underline">{% trans "Launch package" %}</h3>
+        <p class="card-text">
+          {% trans "Best for new businesses that want to look premium online and start getting leads." %}
+        </p>
+        <ul class="pkg-list">
+          <li>{% trans "Landing page or small corporate site" %}</li>
+          <li>{% trans "Brand style (colors + typography)" %}</li>
+          <li>{% trans "Lead form + WhatsApp/Telegram buttons" %}</li>
+          <li>{% trans "Deployment + SSL" %}</li>
+        </ul>
+      </div>
+
+      <div class="card package-card">
+        <p class="card-pill">{% trans "GROW" %}</p>
+        <h3 class="card-title title-underline">{% trans "Growth package" %}</h3>
+        <p class="card-text">
+          {% trans "For businesses that need content, consistency, and more sales channels." %}
+        </p>
+        <ul class="pkg-list">
+          <li>{% trans "Website improvements + new sections" %}</li>
+          <li>{% trans "SMM system: templates + plan" %}</li>
+          <li>{% trans "Marketplace setup (Uzum/Yandex)" %}</li>
+          <li>{% trans "Monthly support & improvements" %}</li>
+        </ul>
+      </div>
+
+      <div class="card package-card">
+        <p class="card-pill">{% trans "SYSTEM" %}</p>
+        <h3 class="card-title title-underline">{% trans "Automation package" %}</h3>
+        <p class="card-text">
+          {% trans "For companies that want speed, structure, and less manual operations." %}
+        </p>
+        <ul class="pkg-list">
+          <li>{% trans "Business app / internal tool" %}</li>
+          <li>{% trans "Telegram bot + integrations" %}</li>
+          <li>{% trans "Admin dashboards / reporting" %}</li>
+          <li>{% trans "Support + future scaling" %}</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ (LIGHT) -->
+<section class="section light">
+  <div class="container">
+    <h2 class="section-title title-underline">{% trans "FAQ" %}</h2>
+    <p class="section-sub">{% trans "Quick answers before you contact us." %}</p>
+
+    <div class="faq">
+      <details class="faq-item">
+        <summary class="faq-q">{% trans "How long does a website take?" %}</summary>
+        <p class="faq-a">{% trans "Usually 7–21 days depending on content, complexity, and approvals." %}</p>
+      </details>
+
+      <details class="faq-item">
+        <summary class="faq-q">{% trans "Do you support after launch?" %}</summary>
+        <p class="faq-a">{% trans "Yes. We offer long-term support for edits, improvements, and growth." %}</p>
+      </details>
+
+      <details class="faq-item">
+        <summary class="faq-q">{% trans "Can you manage marketplaces + SMM together?" %}</summary>
+        <p class="faq-a">{% trans "Yes — that's exactly our \"group\" model: one plan, multiple directions." %}</p>
+      </details>
+
+      <details class="faq-item">
+        <summary class="faq-q">{% trans "Do you work with Uzbek / Russian / English?" %}</summary>
+        <p class="faq-a">{% trans "Yes, we can build and manage content in multiple languages." %}</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- CTA (NAVY) -->
+<section class="section dark services-navy">
+  <div class="container">
+    <div class="cta-navy">
+      <div class="cta-navy-left">
+        <h2 class="title-underline">{% trans "Let's build your system" %}</h2>
+        <p class="services-sub-light">
+          {% trans "Tell us what you need — we'll respond with a clear plan and next steps." %}
+        </p>
+      </div>
+
+      <div class="cta-navy-right">
+        <a class="btn-primary" href="{% url 'contact' %}">{% trans "Contact us" %}</a>
+        <a class="btn-outline" href="{% url 'portfolio' %}">{% trans "Explore portfolio" %}</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script>
+  (function () {
+    const cards = document.querySelectorAll('#service-cards .service-card');
+    cards.forEach(card => {
+      card.addEventListener('touchstart', () => {
+        cards.forEach(c => c.classList.remove('is-tapped'));
+        card.classList.add('is-tapped');
+        setTimeout(() => card.classList.remove('is-tapped'), 650);
+      }, {passive:true});
+    });
+  })();
+</script>
+
+{% endblock %}

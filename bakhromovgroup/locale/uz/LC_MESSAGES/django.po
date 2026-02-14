@@ -1,0 +1,1328 @@
+# Uzbek translations for Bakhromov Group
+# Copyright (C) 2024
+msgid ""
+msgstr ""
+"Project-Id-Version: 1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+# Navigation
+msgid "Home"
+msgstr "Bosh sahifa"
+
+msgid "About"
+msgstr "Biz haqimizda"
+
+msgid "Services"
+msgstr "Xizmatlar"
+
+msgid "Portfolio"
+msgstr "Portfolio"
+
+msgid "Blog"
+msgstr "Blog"
+
+msgid "Contact"
+msgstr "Aloqa"
+
+msgid "Toggle navigation"
+msgstr "Menyuni ochish"
+
+# Footer
+msgid "Digital solutions for businesses in Uzbekistan."
+msgstr "O'zbekistondagi bizneslar uchun raqamli yechimlar."
+
+msgid "Social media"
+msgstr "Ijtimoiy tarmoqlar"
+
+msgid "Phone"
+msgstr "Telefon"
+
+msgid "Email"
+msgstr "Elektron pochta"
+
+msgid "All rights reserved. Made in Uzbekistan"
+msgstr "Barcha huquqlar himoyalangan. O'zbekistonda yaratilgan"
+
+msgid "Sitemap"
+msgstr "Sayt xaritasi"
+
+msgid "Website development"
+msgstr "Veb-sayt ishlab chiqish"
+
+msgid "Social media management"
+msgstr "Ijtimoiy tarmoqlarni boshqarish"
+
+msgid "Uzum & Yandex Market"
+msgstr "Uzum va Yandex Market"
+
+msgid "Branding & design"
+msgstr "Brending va dizayn"
+
+# Home Page
+msgid "Bakhromov Group — Digital Solutions in Uzbekistan"
+msgstr "Bakhromov Group — O'zbekistonda raqamli yechimlar"
+
+msgid "We Build Your Digital Future"
+msgstr "Raqamli kelajagingizni quramiz"
+
+msgid "Websites, social media, and e-commerce solutions for modern businesses in Uzbekistan."
+msgstr "O'zbekistondagi zamonaviy bizneslar uchun veb-saytlar, ijtimoiy tarmoqlar va elektron tijorat yechimlari."
+
+msgid "Book a free consultation"
+msgstr "Bepul maslahat olish"
+
+msgid "View services"
+msgstr "Xizmatlarni ko'rish"
+
+msgid "From idea to launch – we create clean, modern and result-driven digital products."
+msgstr "G'oyadan ishga tushirishgacha — biz toza, zamonaviy va natijaga yo'naltirilgan raqamli mahsulotlar yaratamiz."
+
+msgid "What we do"
+msgstr "Nima qilamiz"
+
+msgid "Complete Digital Services"
+msgstr "To'liq raqamli xizmatlar"
+
+msgid "We help companies launch modern websites, manage Instagram and Telegram, and sell on Uzum and Yandex Market with full technical support."
+msgstr "Biz kompaniyalarga zamonaviy veb-saytlarni ishga tushirishda, Instagram va Telegramni boshqarishda va to'liq texnik yordam bilan Uzum va Yandex Marketda sotishda yordam beramiz."
+
+msgid "Marketplace setup (Uzum / Yandex)"
+msgstr "Marketplace sozlash (Uzum / Yandex)"
+
+msgid "Branding and visual identity"
+msgstr "Brending va vizual identifikatsiya"
+
+msgid "Complete Digital Services in One Place"
+msgstr "Barcha raqamli xizmatlar bir joyda"
+
+msgid "We provide end-to-end digital solutions so you can focus on your business while we handle technology and design."
+msgstr "Biz to'liq raqamli yechimlarni taqdim etamiz, siz biznesingizga e'tibor qaratishingiz mumkin, biz esa texnologiya va dizayn bilan shug'ullanamiz."
+
+msgid "Website Development"
+msgstr "Veb-sayt ishlab chiqish"
+
+msgid "Fast, modern websites for business — landing pages, corporate sites, online shops."
+msgstr "Biznes uchun tez va zamonaviy veb-saytlar — landing sahifalar, korporativ saytlar, onlayn do'konlar."
+
+msgid "Learn more"
+msgstr "Batafsil"
+
+msgid "Social Media Management"
+msgstr "Ijtimoiy tarmoqlarni boshqarish"
+
+msgid "Content planning, design templates, and monthly account growth strategies."
+msgstr "Kontent rejalashtirish, dizayn shablonlari va oylik hisobni o'sish strategiyalari."
+
+msgid "E-commerce"
+msgstr "Elektron tijorat"
+
+msgid "Seller account(Uzum & Yandex Market) setup, product uploads, descriptions, and advertising management."
+msgstr "Sotuvchi hisobi (Uzum va Yandex Market) sozlash, mahsulotlarni yuklash, tavsiflar va reklama boshqaruvi."
+
+msgid "Business Apps & Tools"
+msgstr "Biznes ilovalar va vositalar"
+
+msgid "Custom web and mobile applications to automate workflows, dashboards, and internal tools"
+msgstr "Ish jarayonlarini avtomatlashtirish uchun maxsus veb va mobil ilovalar, dashboard va ichki vositalar"
+
+msgid "Automation & Chat Bots"
+msgstr "Avtomatlashtirish va chat-botlar"
+
+msgid "Smart Telegram bots for businesses: automation, orders, CRM integration, support systems, and interactive tools for customers."
+msgstr "Biznes uchun aqlli Telegram botlari: avtomatlashtirish, buyurtmalar, CRM integratsiyasi, yordam tizimlari va mijozlar uchun interaktiv vositalar."
+
+msgid "Business Accounting Services"
+msgstr "Biznes buxgalteriya xizmatlari"
+
+msgid "Bookkeeping, expense tracking, monthly financial reports, tax documentation, and full financial management support."
+msgstr "Buxgalteriya hisobi, xarajatlarni kuzatish, oylik moliyaviy hisobotlar, soliq hujjatlari va to'liq moliyaviy boshqaruv yordami."
+
+msgid "Why Choose Bakhromov Group?"
+msgstr "Nima uchun Bakhromov Groupni tanlash kerak?"
+
+msgid "We combine modern design, fast development and marketplace expertise to help your business grow."
+msgstr "Biz biznesingizni o'stirishga yordam berish uchun zamonaviy dizayn, tez ishlab chiqish va marketplace tajribasini birlashtiramiz."
+
+msgid "Premium design"
+msgstr "Premium dizayn"
+
+msgid "Clean, modern and mobile-friendly interfaces so your brand looks strong and trustworthy."
+msgstr "Brendingiz kuchli va ishonchli ko'rinishi uchun toza, zamonaviy va mobil qulay interfeyslar."
+
+msgid "Fast development"
+msgstr "Tez ishlab chiqish"
+
+msgid "We build websites on Django with clear structure, ready for future growth and integrations."
+msgstr "Biz Djangoda aniq tuzilma bilan veb-saytlar qilamiz, kelajakdagi o'sish va integratsiyalarga tayyor."
+
+msgid "Marketplace expertise"
+msgstr "Marketplace tajribasi"
+
+msgid "Experience with Uzum & Yandex Market: account setup, product upload, titles and media."
+msgstr "Uzum va Yandex Market bilan tajriba: hisob sozlash, mahsulot yuklash, sarlavhalar va media."
+
+msgid "Clear communication"
+msgstr "Aniq muloqot"
+
+msgid "Transparent pricing, regular updates and support in Russian, Uzbek and English."
+msgstr "Shaffof narxlar, muntazam yangilanishlar va rus, o'zbek va ingliz tillarida yordam."
+
+msgid "Where Our Work Lives"
+msgstr "Bizning ishlarimiz"
+
+msgid "Real projects we've built for our clients."
+msgstr "Mijozlarimiz uchun qurgan haqiqiy loyihalar."
+
+msgid "project"
+msgstr "loyiha"
+
+msgid "We are currently working on our first public projects. Contact us and your brand can be one of the first featured here."
+msgstr "Hozirda birinchi ommaviy loyihalarimiz ustida ishlayapmiz. Biz bilan bog'laning va brendingiz bu yerda birinchilardan biri bo'lishi mumkin."
+
+msgid "Let's Work Together"
+msgstr "Birga ishlaylik"
+
+msgid "Tell us about your website, app, marketplace or automation idea – we'll come back with a clear plan and next steps."
+msgstr "Bizga veb-sayt, ilova, marketplace yoki avtomatlashtirish g'oyangiz haqida ayting — biz aniq reja va keyingi qadamlar bilan qaytamiz."
+
+# About Page
+msgid "About | Bakhromov Group"
+msgstr "Biz haqimizda | Bakhromov Group"
+
+msgid "ABOUT BAKHROMOV GROUP"
+msgstr "BAKHROMOV GROUP HAQIDA"
+
+msgid "Full digital service for businesses in Uzbekistan"
+msgstr "O'zbekistondagi bizneslar uchun to'liq raqamli xizmat"
+
+msgid "We deliver complete solutions: websites, Telegram bots, business apps, e-commerce setup (Uzum / Yandex), social media management, and accounting support — with clear communication and responsibility."
+msgstr "Biz to'liq yechimlarni taqdim etamiz: veb-saytlar, Telegram botlar, biznes ilovalar, elektron tijorat sozlash (Uzum / Yandex), ijtimoiy tarmoqlarni boshqarish va buxgalteriya yordami — aniq muloqot va mas'uliyat bilan."
+
+msgid "OUR MISSION"
+msgstr "BIZNING MISSIYAMIZ"
+
+msgid "Build trust, growth, and automation"
+msgstr "Ishonch, o'sish va avtomatlashtirishni qurish"
+
+msgid "We help business owners look premium online, sell more, and run faster with reliable systems, clear branding, and smart operations."
+msgstr "Biz biznes egalariga onlaynda premium ko'rinishga ega bo'lishda, ko'proq sotishda va ishonchli tizimlar, aniq brending va aqlli operatsiyalar bilan tezroq ishlashda yordam beramiz."
+
+msgid "Premium design + modern UI"
+msgstr "Premium dizayn + zamonaviy UI"
+
+msgid "Django development + admin control"
+msgstr "Django ishlab chiqish + admin boshqaruv"
+
+msgid "Strong content + clear strategy"
+msgstr "Kuchli kontent + aniq strategiya"
+
+msgid "Support and long-term partnership"
+msgstr "Yordam va uzoq muddatli hamkorlik"
+
+msgid "How our service works"
+msgstr "Xizmatimiz qanday ishlaydi"
+
+msgid "We are organized like a real group: each direction has its own specialist — so your business gets complete support, not just one person doing everything."
+msgstr "Biz haqiqiy guruh kabi tashkil topganmiz: har bir yo'nalishning o'z mutaxassisi bor — shuning uchun biznesingiz to'liq yordam oladi, faqat bitta odam hamma narsani qilmaydi."
+
+msgid "One team, multiple directions"
+msgstr "Bir jamoa, ko'p yo'nalishlar"
+
+msgid "Many businesses need more than a website. They also need content, sales channels, automation, and documentation. We combine those services under one roof."
+msgstr "Ko'pgina bizneslar veb-saytdan ko'proq narsaga muhtoj. Ularga kontent, savdo kanallari, avtomatlashtirish va hujjatlar ham kerak. Biz bu xizmatlarni bir tom ostida birlashtirdik."
+
+msgid "Development:"
+msgstr "Ishlab chiqish:"
+
+msgid "website + admin system + deployment"
+msgstr "veb-sayt + admin tizimi + joylashtirish"
+
+msgid "SMM:"
+msgstr "SMM:"
+
+msgid "content plan + design + posting + growth"
+msgstr "kontent rejasi + dizayn + joylashtirish + o'sish"
+
+msgid "Accounting:"
+msgstr "Buxgalteriya:"
+
+msgid "documentation + structured business support"
+msgstr "hujjatlar + tuzilgan biznes yordami"
+
+msgid "You negotiate once"
+msgstr "Bir marta muzokaralar"
+
+msgid "You don't need to search separate freelancers. You talk to one group, we build a clear plan, and the right specialist works on your task."
+msgstr "Alohida frilanserlarni qidirish shart emas. Siz bir guruh bilan gaplashasiz, biz aniq reja tuzamiz va to'g'ri mutaxassis vazifangiz ustida ishlaydi."
+
+msgid "Clear responsibility"
+msgstr "Aniq mas'uliyat"
+
+msgid "Each service has a responsible person."
+msgstr "Har bir xizmat uchun mas'ul shaxs bor."
+
+msgid "Real content"
+msgstr "Haqiqiy kontent"
+
+msgid "Photo & video creation supports your SMM."
+msgstr "Foto va video yaratish SMMingizni qo'llab-quvvatlaydi."
+
+msgid "Future-ready"
+msgstr "Kelajakga tayyor"
+
+msgid "We build systems that can grow with your business."
+msgstr "Biz biznesingiz bilan birga o'sadigan tizimlar quramiz."
+
+msgid "Our teams"
+msgstr "Bizning jamoalarimiz"
+
+msgid "Three main directions — enough to cover business needs professionally."
+msgstr "Uchta asosiy yo'nalish — biznes ehtiyojlarini professional darajada qoplash uchun etarli."
+
+msgid "DEVELOPMENT"
+msgstr "ISHLAB CHIQISH"
+
+msgid "Django websites, admin panels, automation tools, and business apps — built with clean structure and reliable deployment."
+msgstr "Django veb-saytlar, admin panellar, avtomatlashtirish vositalari va biznes ilovalar — toza tuzilma va ishonchli joylashtirish bilan qurilgan."
+
+msgid "See the team"
+msgstr "Jamoani ko'rish"
+
+msgid "SMM"
+msgstr "SMM"
+
+msgid "Instagram / Telegram / LinkedIn: content plan, post designs, captions, publishing, and growth strategy — supported by real photo & video."
+msgstr "Instagram / Telegram / LinkedIn: kontent rejasi, post dizaynlari, izohlar, joylashtirish va o'sish strategiyasi — haqiqiy foto va video bilan qo'llab-quvvatlanadi."
+
+msgid "ACCOUNTING"
+msgstr "BUXGALTERIYA"
+
+msgid "Documentation setup and accounting support for businesses that want structure, clarity, and professional control."
+msgstr "Tuzilma, aniqlik va professional nazoratni xohlaydigan bizneslar uchun hujjatlar sozlash va buxgalteriya yordami."
+
+msgid "How we work"
+msgstr "Qanday ishlaymiz"
+
+msgid "Simple and professional — you always know what's happening and what's next."
+msgstr "Oddiy va professional — siz har doim nima bo'layotganini va keyin nima bo'lishini bilasiz."
+
+msgid "Discovery"
+msgstr "Kashfiyot"
+
+msgid "We clarify your goal, audience, and what success looks like."
+msgstr "Biz maqsadingiz, auditoriyangiz va muvaffaqiyat qanday ko'rinishini aniqlaymiz."
+
+msgid "How we do it"
+msgstr "Qanday qilamiz"
+
+msgid "Short interview: business goal + competitors"
+msgstr "Qisqa suhbat: biznes maqsadi + raqobatchilar"
+
+msgid "We define target audience + main offer"
+msgstr "Maqsadli auditoriya + asosiy taklifni aniqlaymiz"
+
+msgid "We collect content: logo, photos, texts (or we create them)"
+msgstr "Kontent yig'amiz: logo, rasmlar, matnlar (yoki biz ularni yaratamiz)"
+
+msgid "Plan"
+msgstr "Reja"
+
+msgid "We propose structure, timeline, and a clear plan you can approve."
+msgstr "Biz tuzilma, vaqt jadvali va tasdiqlashingiz mumkin bo'lgan aniq rejani taklif qilamiz."
+
+msgid "Site map / content plan"
+msgstr "Sayt xaritasi / kontent rejasi"
+
+msgid "Design direction + colors + layout decisions"
+msgstr "Dizayn yo'nalishi + ranglar + tartib qarorlari"
+
+msgid "Task breakdown + timeline + responsibilities"
+msgstr "Vazifalarni taqsimlash + vaqt jadvali + mas'uliyat"
+
+msgid "Build"
+msgstr "Qurish"
+
+msgid "Design + development with updates. You review and we improve fast."
+msgstr "Dizayn + ishlab chiqish yangilanishlar bilan. Siz ko'rib chiqasiz va biz tez yaxshilaymiz."
+
+msgid "Frontend UI + responsive design"
+msgstr "Frontend UI + moslashuvchan dizayn"
+
+msgid "Backend (Django) + admin control"
+msgstr "Backend (Django) + admin boshqaruv"
+
+msgid "Weekly updates and revisions"
+msgstr "Haftalik yangilanishlar va qayta ko'rib chiqishlar"
+
+msgid "Launch & support"
+msgstr "Ishga tushirish va yordam"
+
+msgid "We deploy, test, and support changes so your business keeps growing."
+msgstr "Biz joylashtirmiz, sinovdan o'tkazamiz va biznesingiz o'sishda davom etishi uchun o'zgarishlarni qo'llab-quvvatlaymiz."
+
+msgid "Deployment + SSL + speed checks"
+msgstr "Joylashtirish + SSL + tezlik tekshiruvi"
+
+msgid "Testing on phone / tablet / PC"
+msgstr "Telefon / planshet / kompyuterda sinov"
+
+msgid "Support plan: edits, improvements, growth"
+msgstr "Yordam rejasi: tahrirlash, yaxshilash, o'sish"
+
+msgid "Our promise"
+msgstr "Bizning va'damiz"
+
+msgid "We focus on trust — that's why we work with clear communication and real responsibility."
+msgstr "Biz ishonchga e'tibor qaratamiz — shuning uchun aniq muloqot va haqiqiy mas'uliyat bilan ishlaymiz."
+
+msgid "Transparent updates, clear deadlines, quick responses."
+msgstr "Shaffof yangilanishlar, aniq muddatlar, tez javoblar."
+
+msgid "Modern style that makes your brand look strong and trustworthy."
+msgstr "Brendingizni kuchli va ishonchli ko'rsatadigan zamonaviy uslub."
+
+msgid "Admin-friendly control"
+msgstr "Admin uchun qulay boshqaruv"
+
+msgid "You can manage content from admin instead of editing code."
+msgstr "Kodni tahrirlash o'rniga admindan kontentni boshqarishingiz mumkin."
+
+msgid "Long-term support"
+msgstr "Uzoq muddatli yordam"
+
+msgid "After launch we help with edits, improvements, and growth."
+msgstr "Ishga tushirilgandan keyin biz tahrirlash, yaxshilash va o'sishda yordam beramiz."
+
+msgid "Our principles"
+msgstr "Bizning tamoyillarimiz"
+
+msgid "What clients usually appreciate most when working with us."
+msgstr "Biz bilan ishlashda mijozlar odatda nimani ko'proq qadrlaydi."
+
+msgid "Professional structure"
+msgstr "Professional tuzilma"
+
+msgid "We build systems that are easy to manage and easy to grow."
+msgstr "Biz boshqarish oson va o'stirish oson bo'lgan tizimlar quramiz."
+
+msgid "Real results"
+msgstr "Haqiqiy natijalar"
+
+msgid "Not only \"beautiful\". We focus on trust, speed, and business impact."
+msgstr "Faqat \"chiroyli\" emas. Biz ishonch, tezlik va biznes ta'siriga e'tibor qaratamiz."
+
+msgid "One partner"
+msgstr "Bitta hamkor"
+
+msgid "Web + SMM + accounting support — one group, one plan, one responsibility."
+msgstr "Veb + SMM + buxgalteriya yordami — bitta guruh, bitta reja, bitta mas'uliyat."
+
+msgid "Let's work together"
+msgstr "Birga ishlaylik"
+
+msgid "Tell us what you need — and we'll respond with a clear plan and next steps."
+msgstr "Bizga nima kerakligini ayting — va biz aniq reja va keyingi qadamlar bilan javob beramiz."
+
+msgid "Contact us"
+msgstr "Biz bilan bog'laning"
+
+msgid "Explore services"
+msgstr "Xizmatlarni ko'rish"
+
+# Services Page
+msgid "Services | Bakhromov Group"
+msgstr "Xizmatlar | Bakhromov Group"
+
+msgid "SERVICES"
+msgstr "XIZMATLAR"
+
+msgid "Full digital support for businesses in Uzbekistan"
+msgstr "O'zbekistondagi bizneslar uchun to'liq raqamli yordam"
+
+msgid "We don't just \"make a website\". We build your full digital system: premium design, development, sales channels, automation, and support — so your business looks strong and grows faster."
+msgstr "Biz shunchaki \"veb-sayt qilmaymiz\". Biz sizning to'liq raqamli tizimingizni quramiz: premium dizayn, ishlab chiqish, savdo kanallari, avtomatlashtirish va yordam — shuning uchun biznesingiz kuchli ko'rinadi va tezroq o'sadi."
+
+msgid "Long-term support & growth"
+msgstr "Uzoq muddatli yordam va o'sish"
+
+msgid "WHAT YOU GET"
+msgstr "NIMA OLASIZ"
+
+msgid "A complete digital system"
+msgstr "To'liq raqamli tizim"
+
+msgid "We connect brand, website, content, marketplaces, and automation so everything works together."
+msgstr "Biz brend, veb-sayt, kontent, marketplace va avtomatlashtirish birga ishlashi uchun ulashtiramiz."
+
+msgid "Clear plan + timeline + responsibility"
+msgstr "Aniq reja + vaqt jadvali + mas'uliyat"
+
+msgid "Fast communication and weekly updates"
+msgstr "Tez muloqot va haftalik yangilanishlar"
+
+msgid "Admin-friendly system (edit without code)"
+msgstr "Admin uchun qulay tizim (kodsiz tahrirlash)"
+
+msgid "Deployment + SSL + technical support"
+msgstr "Joylashtirish + SSL + texnik yordam"
+
+msgid "Our core services"
+msgstr "Asosiy xizmatlarimiz"
+
+msgid "Each service has a dedicated specialist — but you communicate with one group. Choose a direction and see what's included."
+msgstr "Har bir xizmat uchun maxsus mutaxassis bor — lekin siz bitta guruh bilan muloqot qilasiz. Yo'nalishni tanlang va nima kiritilganini ko'ring."
+
+msgid "Premium landing pages, corporate websites, and online shops — fast, clean, and scalable."
+msgstr "Premium landing sahifalar, korporativ veb-saytlar va onlayn do'konlar — tez, toza va kengaytiriladigan."
+
+msgid "Open details"
+msgstr "Tafsilotlarni ochish"
+
+msgid "SMM & Content System"
+msgstr "SMM va kontent tizimi"
+
+msgid "Strategy, templates, captions, publishing, growth — Instagram / Telegram / LinkedIn."
+msgstr "Strategiya, shablonlar, izohlar, joylashtirish, o'sish — Instagram / Telegram / LinkedIn."
+
+msgid "Uzum & Yandex Market Setup"
+msgstr "Uzum va Yandex Market sozlash"
+
+msgid "Seller account setup, product cards, titles, media, ads, and full marketplace management."
+msgstr "Sotuvchi hisobi sozlash, mahsulot kartalari, sarlavhalar, media, reklamalar va to'liq marketplace boshqaruvi."
+
+msgid "Business Apps & Automation"
+msgstr "Biznes ilovalar va avtomatlashtirish"
+
+msgid "Internal dashboards, CRM-like tools, calculators, portals — built around your workflow."
+msgstr "Ichki dashboardlar, CRM-ga o'xshash vositalar, kalkulyatorlar, portallar — ish jarayoningiz atrofida qurilgan."
+
+msgid "Telegram Bots & Systems"
+msgstr "Telegram botlar va tizimlar"
+
+msgid "Orders, support, CRM integration, auto replies, payments, and smart customer flows."
+msgstr "Buyurtmalar, yordam, CRM integratsiyasi, avtomatik javoblar, to'lovlar va aqlli mijoz oqimlari."
+
+msgid "Accounting Support"
+msgstr "Buxgalteriya yordami"
+
+msgid "Documentation, bookkeeping support, structure, reporting — for businesses that want control."
+msgstr "Hujjatlar, buxgalteriya yordami, tuzilma, hisobot — nazoratni xohlaydigan bizneslar uchun."
+
+msgid "What we deliver to your business"
+msgstr "Biznesingizga nima yetkazamiz"
+
+msgid "Not random tasks — a full system. Here's what clients usually receive."
+msgstr "Tasodifiy vazifalar emas — to'liq tizim. Mana mijozlar odatda nima oladi."
+
+msgid "Premium brand presence"
+msgstr "Premium brend mavjudligi"
+
+msgid "Modern design, trust-focused UI, and consistent visuals across website + social media."
+msgstr "Zamonaviy dizayn, ishonchga yo'naltirilgan UI va veb-sayt + ijtimoiy tarmoqlarda izchil vizual."
+
+msgid "Admin-friendly management"
+msgstr "Admin uchun qulay boshqaruv"
+
+msgid "Update content from admin — no need to edit code for small changes."
+msgstr "Admindan kontentni yangilang — kichik o'zgarishlar uchun kodni tahrirlash kerak emas."
+
+msgid "Sales channels setup"
+msgstr "Savdo kanallari sozlash"
+
+msgid "Marketplace readiness (Uzum/Yandex), funnels, lead forms, and conversion structure."
+msgstr "Marketplace tayyorgarlik (Uzum/Yandex), voronkalar, yetakchi formalar va konversiya tuzilmasi."
+
+msgid "Automation & speed"
+msgstr "Avtomatlashtirish va tezlik"
+
+msgid "Telegram bots, integrations, auto replies, internal tools — less manual work."
+msgstr "Telegram botlar, integratsiyalar, avtomatik javoblar, ichki vositalar — kamroq qo'lda ish."
+
+msgid "Weekly updates, transparent scope, and a plan you can approve."
+msgstr "Haftalik yangilanishlar, shaffof ko'lam va tasdiqlashingiz mumkin bo'lgan reja."
+
+msgid "Support after launch"
+msgstr "Ishga tushirilgandan keyin yordam"
+
+msgid "Fixes, improvements, new features — long-term partnership, not \"goodbye after delivery\"."
+msgstr "Tuzatishlar, yaxshilashlar, yangi funksiyalar — uzoq muddatli hamkorlik, \"yetkazilgandan keyin xayr\" emas."
+
+msgid "Simple, professional, and predictable — you always know what's happening."
+msgstr "Oddiy, professional va bashorat qilinadigan — siz har doim nima bo'layotganini bilasiz."
+
+msgid "Goal, audience, competitors, and content collection."
+msgstr "Maqsad, auditoriya, raqobatchilar va kontent yig'ish."
+
+msgid "Structure, timeline, responsibilities, and clear proposal."
+msgstr "Tuzilma, vaqt jadvali, mas'uliyat va aniq taklif."
+
+msgid "Design + development + iterations with regular updates."
+msgstr "Dizayn + ishlab chiqish + muntazam yangilanishlar bilan takrorlash."
+
+msgid "Deploy, test, and support improvements after launch."
+msgstr "Joylashtirish, sinov va ishga tushirilgandan keyin yaxshilanishlarni qo'llab-quvvatlash."
+
+msgid "What most companies need"
+msgstr "Ko'pchilik kompaniyalar nimaga muhtoj"
+
+msgid "Choose a direction — we'll build the right combination for your business."
+msgstr "Yo'nalishni tanlang — biz biznesingiz uchun to'g'ri kombinatsiyani quramiz."
+
+msgid "START"
+msgstr "BOSHLANG'ICH"
+
+msgid "Launch package"
+msgstr "Ishga tushirish paketi"
+
+msgid "Best for new businesses that want to look premium online and start getting leads."
+msgstr "Onlaynda premium ko'rinishni xohlaydigan va yetakchilarni olishni boshlamoqchi bo'lgan yangi bizneslar uchun eng yaxshisi."
+
+msgid "Landing page or small corporate site"
+msgstr "Landing sahifa yoki kichik korporativ sayt"
+
+msgid "Brand style (colors + typography)"
+msgstr "Brend uslubi (ranglar + tipografiya)"
+
+msgid "Lead form + WhatsApp/Telegram buttons"
+msgstr "Yetakchi forma + WhatsApp/Telegram tugmalari"
+
+msgid "Deployment + SSL"
+msgstr "Joylashtirish + SSL"
+
+msgid "GROW"
+msgstr "O'SISH"
+
+msgid "Growth package"
+msgstr "O'sish paketi"
+
+msgid "For businesses that need content, consistency, and more sales channels."
+msgstr "Kontent, izchillik va ko'proq savdo kanallariga muhtoj bizneslar uchun."
+
+msgid "Website improvements + new sections"
+msgstr "Veb-sayt yaxshilash + yangi bo'limlar"
+
+msgid "SMM system: templates + plan"
+msgstr "SMM tizimi: shablonlar + reja"
+
+msgid "Monthly support & improvements"
+msgstr "Oylik yordam va yaxshilanishlar"
+
+msgid "SYSTEM"
+msgstr "TIZIM"
+
+msgid "Automation package"
+msgstr "Avtomatlashtirish paketi"
+
+msgid "For companies that want speed, structure, and less manual operations."
+msgstr "Tezlik, tuzilma va kamroq qo'lda operatsiyalarni xohlaydigan kompaniyalar uchun."
+
+msgid "Business app / internal tool"
+msgstr "Biznes ilova / ichki vosita"
+
+msgid "Telegram bot + integrations"
+msgstr "Telegram bot + integratsiyalar"
+
+msgid "Admin dashboards / reporting"
+msgstr "Admin dashboardlar / hisobot"
+
+msgid "Support + future scaling"
+msgstr "Yordam + kelajakda kengaytirish"
+
+msgid "FAQ"
+msgstr "Tez-tez beriladigan savollar"
+
+msgid "Quick answers before you contact us."
+msgstr "Biz bilan bog'lanishdan oldin tez javoblar."
+
+msgid "How long does a website take?"
+msgstr "Veb-sayt qancha vaqt oladi?"
+
+msgid "Usually 7–21 days depending on content, complexity, and approvals."
+msgstr "Odatda kontent, murakkablik va tasdiqlarga qarab 7-21 kun."
+
+msgid "Do you support after launch?"
+msgstr "Ishga tushirilgandan keyin yordam berasizmi?"
+
+msgid "Yes. We offer long-term support for edits, improvements, and growth."
+msgstr "Ha. Biz tahrirlash, yaxshilash va o'sish uchun uzoq muddatli yordam taklif qilamiz."
+
+msgid "Can you manage marketplaces + SMM together?"
+msgstr "Marketplace va SMMni birga boshqara olasizmi?"
+
+msgid "Yes — that's exactly our \"group\" model: one plan, multiple directions."
+msgstr "Ha — bu bizning \"guruh\" modelimiz: bitta reja, ko'plab yo'nalishlar."
+
+msgid "Do you work with Uzbek / Russian / English?"
+msgstr "O'zbek / rus / ingliz tillarida ishlay olasizmi?"
+
+msgid "Yes, we can build and manage content in multiple languages."
+msgstr "Ha, biz bir nechta tillarda kontent yaratishimiz va boshqarishimiz mumkin."
+
+msgid "Let's build your system"
+msgstr "Tizimingizni quramiz"
+
+msgid "Explore portfolio"
+msgstr "Portfolioni ko'rish"
+
+# Portfolio Page
+msgid "Portfolio | Bakhromov Group"
+msgstr "Portfolio | Bakhromov Group"
+
+msgid "PORTFOLIO"
+msgstr "PORTFOLIO"
+
+msgid "Where our work lives"
+msgstr "Bizning ishlarimiz"
+
+msgid "Real projects we've built for clients across websites, social media, e-commerce, apps, bots, and accounting services."
+msgstr "Biz mijozlar uchun veb-saytlar, ijtimoiy tarmoqlar, elektron tijorat, ilovalar, botlar va buxgalteriya xizmatlarida qurgan haqiqiy loyihalar."
+
+msgid "Our Projects"
+msgstr "Bizning loyihalarimiz"
+
+msgid "Real brands and businesses we've worked with, grouped by service category."
+msgstr "Biz bilan ishlagan haqiqiy brendlar va bizneslar, xizmat toifasi bo'yicha guruhlangan."
+
+msgid "No projects yet"
+msgstr "Hali loyihalar yo'q"
+
+msgid "Projects will appear here once added through the Django admin panel."
+msgstr "Django admin paneli orqali qo'shilgandan keyin loyihalar bu yerda paydo bo'ladi."
+
+msgid "How to add projects:"
+msgstr "Loyihalarni qanday qo'shish:"
+
+msgid "1. Go to"
+msgstr "1. Kirish"
+
+msgid "2. Click on \"Brand projects\""
+msgstr "2. \"Brend loyihalari\" ni bosing"
+
+msgid "3. Click \"Add Brand Project\""
+msgstr "3. \"Brend loyihasini qo'shish\" ni bosing"
+
+msgid "4. Upload logo, add name, website URL, and select category"
+msgstr "4. Logo yuklang, nom qo'shing, veb-sayt URL manzilini kiriting va toifani tanlang"
+
+msgid "5. Check \"Is active\" and save"
+msgstr "5. \"Faol\" ni belgilang va saqlang"
+
+msgid "How to manage projects"
+msgstr "Loyihalarni qanday boshqarish"
+
+msgid "All portfolio projects are managed through Django admin — no code required."
+msgstr "Barcha portfolio loyihalar Django admin orqali boshqariladi — kod talab qilinmaydi."
+
+msgid "Add projects via admin"
+msgstr "Admin orqali loyihalarni qo'shish"
+
+msgid "Log in to Django admin, go to \"Brand projects\", and add logos, links, and categories."
+msgstr "Django adminga kiring, \"Brend loyihalari\" ga o'ting va logotipar, havolalar va toifalarni qo'shing."
+
+msgid "Automatic grouping"
+msgstr "Avtomatik guruhlash"
+
+msgid "Projects are automatically grouped by category (Websites, SMM, E-commerce, Apps, Bots, Accounting)."
+msgstr "Loyihalar toifa bo'yicha avtomatik guruhlangan (Veb-saytlar, SMM, Elektron tijorat, Ilovalar, Botlar, Buxgalteriya)."
+
+msgid "Show/hide projects"
+msgstr "Loyihalarni ko'rsatish/yashirish"
+
+msgid "Toggle \"is_active\" in admin to control which projects appear on the portfolio page."
+msgstr "Portfolio sahifasida qaysi loyihalar paydo bo'lishini boshqarish uchun adminda \"is_active\" ni o'zgartiring."
+
+msgid "Want to be featured here?"
+msgstr "Bu yerda ko'rsatilishni xohlaysizmi?"
+
+msgid "Let's build something premium for your business."
+msgstr "Biznesingiz uchun premium narsa quramiz."
+
+# Blog Page
+msgid "Blog | Bakhromov Group"
+msgstr "Blog | Bakhromov Group"
+
+msgid "Updates about what we build right now, and daily posts from our teams."
+msgstr "Hozir nima qurayotganimiz haqida yangilanishlar va jamoalarimizdan kunlik postlar."
+
+msgid "Current project"
+msgstr "Joriy loyiha"
+
+msgid "What we are working on right now."
+msgstr "Hozir nima ustida ishlayapmiz."
+
+msgid "Open project"
+msgstr "Loyihani ochish"
+
+msgid "Updated"
+msgstr "Yangilangan"
+
+msgid "No project update yet. Add one from the admin panel."
+msgstr "Hali loyiha yangilanishi yo'q. Admin panelidan qo'shing."
+
+msgid "Team blogs"
+msgstr "Jamoa bloglari"
+
+msgid "Development, SMM, and Accounting — posts, videos, and behind-the-scenes."
+msgstr "Ishlab chiqish, SMM va Buxgalteriya — postlar, videolar va sahna orqasi."
+
+msgid "All"
+msgstr "Hammasi"
+
+msgid "Watch video"
+msgstr "Videoni tomosha qilish"
+
+msgid "No posts yet. Add Blog Posts from the admin panel."
+msgstr "Hali postlar yo'q. Admin panelidan blog postlarini qo'shing."
+
+# Contact Page
+msgid "Contact | Bakhromov Group"
+msgstr "Aloqa | Bakhromov Group"
+
+msgid "Tell us what you need — website, SMM, e-commerce, automation or accounting. We'll reply with a clear plan and next steps."
+msgstr "Bizga nima kerak ekanligini ayting — veb-sayt, SMM, elektron tijorat, avtomatlashtirish yoki buxgalteriya. Biz aniq reja va keyingi qadamlar bilan javob beramiz."
+
+msgid "Fast response"
+msgstr "Tez javob"
+
+msgid "Professional team"
+msgstr "Professional jamoa"
+
+msgid "Uzbek / Russian / English"
+msgstr "O'zbek / Rus / Ingliz"
+
+msgid "Send a message"
+msgstr "Xabar yuborish"
+
+msgid "We'll review your request and reply with a clear plan."
+msgstr "Biz so'rovingizni ko'rib chiqamiz va aniq reja bilan javob beramiz."
+
+msgid "Full name"
+msgstr "To'liq ism"
+
+msgid "Your name"
+msgstr "Ismingiz"
+
+msgid "Subject"
+msgstr "Mavzu"
+
+msgid "Website / SMM / Bot / Accounting"
+msgstr "Veb-sayt / SMM / Bot / Buxgalteriya"
+
+msgid "Message"
+msgstr "Xabar"
+
+msgid "Tell us about your project..."
+msgstr "Loyihangiz haqida bizga ayting..."
+
+msgid "Send message"
+msgstr "Xabar yuborish"
+
+msgid "By sending this form you agree we can contact you back."
+msgstr "Ushbu formani yuborish orqali siz biz bilan bog'lanishimizga rozilik bildirasiz."
+
+msgid "Contact details"
+msgstr "Aloqa ma'lumotlari"
+
+msgid "Location"
+msgstr "Joylashuv"
+
+msgid "Uzbekistan"
+msgstr "O'zbekiston"
+
+msgid "Response time"
+msgstr "Javob vaqti"
+
+msgid "Usually within 24 hours"
+msgstr "Odatda 24 soat ichida"
+
+msgid "Working style"
+msgstr "Ish uslubi"
+
+msgid "Plan → Build → Support"
+msgstr "Reja → Qurish → Yordam"
+
+msgid "Do you share pricing on the website?"
+msgstr "Veb-saytda narxlarni baham ko'rasizmi?"
+
+msgid "We share pricing after a short call or message, because every project scope is different."
+msgstr "Biz qisqa qo'ng'iroq yoki xabardan keyin narxlarni baham ko'ramiz, chunki har bir loyiha ko'lami har xil."
+
+msgid "Can you manage everything end-to-end?"
+msgstr "Hamma narsani boshdan oxirigacha boshqara olasizmi?"
+
+msgid "Yes — development, content creation, SMM, marketplace setup, and documentation support."
+msgstr "Ha — ishlab chiqish, kontent yaratish, SMM, marketplace sozlash va hujjatlar yordami."
+
+msgid "Do you provide support after launch?"
+msgstr "Ishga tushirilgandan keyin yordam berasizmi?"
+
+msgid "Yes, we can maintain and improve your website/app after release."
+msgstr "Ha, biz chiqarilgandan keyin veb-sayt/ilovangizni saqlab qolishimiz va yaxshilashimiz mumkin."
+
+msgid "Send your idea now — we will come back with a clear plan and next steps."
+msgstr "Endi g'oyangizni yuboring — biz aniq reja va keyingi qadamlar bilan qaytamiz."
+
+# Service Detail Pages Common
+msgid "Back to services"
+msgstr "Xizmatlarga qaytish"
+
+msgid "SPEED"
+msgstr "TEZLIK"
+
+msgid "Fast load + clean code"
+msgstr "Tez yuklash + toza kod"
+
+msgid "CONTROL"
+msgstr "BOSHQARUV"
+
+msgid "Edit content in admin"
+msgstr "Adminda kontentni tahrirlash"
+
+msgid "SECURITY"
+msgstr "XAVFSIZLIK"
+
+msgid "SSL + best practices"
+msgstr "SSL + eng yaxshi amaliyotlar"
+
+msgid "What's included"
+msgstr "Nima kiritilgan"
+
+msgid "A complete website system — not only design."
+msgstr "To'liq veb-sayt tizimi — faqat dizayn emas."
+
+msgid "Design & UI"
+msgstr "Dizayn va UI"
+
+msgid "Modern layout, premium visuals, mobile-first design, and brand consistency."
+msgstr "Zamonaviy tartib, premium vizual, mobil-birinchi dizayn va brend izchilligi."
+
+msgid "Homepage + internal pages"
+msgstr "Bosh sahifa + ichki sahifalar"
+
+msgid "CTA structure and conversion logic"
+msgstr "CTA tuzilmasi va konversiya mantiqi"
+
+msgid "Responsive design for phones/tablets"
+msgstr "Telefonlar/planshetlar uchun moslashuvchan dizayn"
+
+msgid "Development (Django)"
+msgstr "Ishlab chiqish (Django)"
+
+msgid "Clean architecture, admin panel, and scalable features."
+msgstr "Toza arxitektura, admin paneli va kengaytiriladigan funksiyalar."
+
+msgid "Django backend + templates"
+msgstr "Django backend + shablonlar"
+
+msgid "Admin content control"
+msgstr "Admin kontent boshqaruv"
+
+msgid "Forms, SEO basics, analytics readiness"
+msgstr "Formalar, SEO asoslari, tahlil tayyorgarlik"
+
+msgid "Launch & performance"
+msgstr "Ishga tushirish va ishlash"
+
+msgid "We deploy and make sure everything works reliably."
+msgstr "Biz joylashtiramiz va hamma narsa ishonchli ishlashini ta'minlaymiz."
+
+msgid "Domain setup + hosting"
+msgstr "Domen sozlash + hosting"
+
+msgid "SSL (HTTPS) + security config"
+msgstr "SSL (HTTPS) + xavfsizlik konfiguratsiyasi"
+
+msgid "Speed optimization + caching"
+msgstr "Tezlikni optimallashtirish + keshlash"
+
+msgid "Support"
+msgstr "Yordam"
+
+msgid "After launch, we keep improving your system."
+msgstr "Ishga tushirilgandan keyin biz tizimingizni yaxshilashda davom etamiz."
+
+msgid "Edits & improvements"
+msgstr "Tahrirlash va yaxshilash"
+
+msgid "New sections/features"
+msgstr "Yangi bo'limlar/funksiyalar"
+
+msgid "Monthly support options"
+msgstr "Oylik yordam variantlari"
+
+msgid "How we build your website"
+msgstr "Veb-saytingizni qanday quramiz"
+
+msgid "Clear steps — predictable result."
+msgstr "Aniq qadamlar — bashorat qilinadigan natija."
+
+msgid "Goal, audience, competitors, content and requirements."
+msgstr "Maqsad, auditoriya, raqobatchilar, kontent va talablar."
+
+msgid "Hero, sections, UI, and premium visual direction."
+msgstr "Hero, bo'limlar, UI va premium vizual yo'nalish."
+
+msgid "Django + admin + clean frontend + responsive testing."
+msgstr "Django + admin + toza frontend + moslashuvchan sinov."
+
+msgid "Launch"
+msgstr "Ishga tushirish"
+
+msgid "Deploy, SSL, tests, and support after release."
+msgstr "Joylashtirish, SSL, sinovlar va chiqarilgandan keyin yordam."
+
+msgid "Can you connect Telegram/WhatsApp buttons and forms?"
+msgstr "Telegram/WhatsApp tugmalari va formalarini ulasha olasizmi?"
+
+msgid "Yes. We can connect forms, call buttons, and lead flows as needed."
+msgstr "Ha. Biz kerak bo'lganda formalar, qo'ng'iroq tugmalari va yetakchi oqimlarni ulashimiz mumkin."
+
+msgid "Can I edit website content myself?"
+msgstr "Veb-sayt kontentini o'zim tahrirlash mumkinmi?"
+
+msgid "Yes. We build admin-friendly control for text, blog, portfolio, etc."
+msgstr "Ha. Biz matn, blog, portfolio va boshqalar uchun admin uchun qulay boshqaruvni quramiz."
+
+msgid "Do you support multi-language?"
+msgstr "Ko'p tilni qo'llab-quvvatlaysizmi?"
+
+msgid "Yes. Uzbek/Russian/English versions are possible."
+msgstr "Ha. O'zbek/Rus/Ingliz versiyalari mumkin."
+
+msgid "Ready to launch a premium website?"
+msgstr "Premium veb-saytni ishga tushirishga tayyormisiz?"
+
+msgid "Tell us your goal — we'll reply with a clear plan."
+msgstr "Maqsadingizni ayting — biz aniq reja bilan javob beramiz."
+
+# Service SMM
+msgid "SMM & Content System | Bakhromov Group"
+msgstr "SMM va kontent tizimi | Bakhromov Group"
+
+msgid "SOCIAL MEDIA"
+msgstr "IJTIMOIY TARMOQLAR"
+
+msgid "We build a consistent content machine: strategy, templates, captions, publishing, and growth — so your brand looks premium every week."
+msgstr "Biz izchil kontent mashinasini quramiz: strategiya, shablonlar, izohlar, joylashtirish va o'sish — shuning uchun brendingiz har hafta premium ko'rinadi."
+
+msgid "CONSISTENCY"
+msgstr "IZCHILLIK"
+
+msgid "Templates + system"
+msgstr "Shablonlar + tizim"
+
+msgid "STRATEGY"
+msgstr "STRATEGIYA"
+
+msgid "Clear content plan"
+msgstr "Aniq kontent rejasi"
+
+msgid "GROWTH"
+msgstr "O'SISH"
+
+msgid "Monthly improvements"
+msgstr "Oylik yaxshilanishlar"
+
+msgid "Not \"random posts\" — a full system."
+msgstr "\"Tasodifiy postlar\" emas — to'liq tizim."
+
+msgid "Strategy"
+msgstr "Strategiya"
+
+msgid "We define positioning, content pillars, tone, and weekly structure."
+msgstr "Biz pozitsiyalash, kontent ustunlari, ohang va haftalik tuzilmani aniqlaymiz."
+
+msgid "Brand positioning + audience"
+msgstr "Brend pozitsiyalash + auditoriya"
+
+msgid "Content pillars"
+msgstr "Kontent ustunlari"
+
+msgid "Monthly plan"
+msgstr "Oylik reja"
+
+msgid "Design templates"
+msgstr "Dizayn shablonlari"
+
+msgid "Premium post templates that match your website and brand."
+msgstr "Veb-saytingiz va brendingizga mos keladigan premium post shablonlari."
+
+msgid "Feed templates"
+msgstr "Feed shablonlari"
+
+msgid "Story templates"
+msgstr "Story shablonlari"
+
+msgid "Highlights structure"
+msgstr "Highlights tuzilmasi"
+
+msgid "Publishing & management"
+msgstr "Joylashtirish va boshqarish"
+
+msgid "We post, manage, and keep everything consistent."
+msgstr "Biz joylashtiramiz, boshqaramiz va hamma narsani izchil saqlaymiz."
+
+msgid "Posting schedule"
+msgstr "Joylashtirish jadvali"
+
+msgid "Captions + hashtags"
+msgstr "Izohlar + xeshtaglar"
+
+msgid "Basic communication support"
+msgstr "Asosiy muloqot yordami"
+
+msgid "Growth"
+msgstr "O'sish"
+
+msgid "We improve what works and remove what doesn't."
+msgstr "Biz ishlaydigan narsani yaxshilaymiz va ishlamaydigan narsani olib tashlaymiz."
+
+msgid "Monthly performance review"
+msgstr "Oylik ishlash ko'rib chiqish"
+
+msgid "Improve content based on results"
+msgstr "Natijalarga asoslangan holda kontentni yaxshilash"
+
+msgid "Growth recommendations"
+msgstr "O'sish tavsiyalari"
+
+msgid "How we run SMM"
+msgstr "SMMni qanday boshqaramiz"
+
+msgid "Clear workflow — professional result."
+msgstr "Aniq ish jarayoni — professional natija."
+
+msgid "Audit"
+msgstr "Audit"
+
+msgid "We review your brand, competitors, and content level."
+msgstr "Biz brendingiz, raqobatchilar va kontent darajangizni ko'rib chiqamiz."
+
+msgid "System"
+msgstr "Tizim"
+
+msgid "Templates, plan, content rules, and posting rhythm."
+msgstr "Shablonlar, reja, kontent qoidalari va joylashtirish ritmi."
+
+msgid "Execute"
+msgstr "Bajarish"
+
+msgid "Design + captions + publishing + consistency."
+msgstr "Dizayn + izohlar + joylashtirish + izchillik."
+
+msgid "Improve"
+msgstr "Yaxshilash"
+
+msgid "Monthly review and upgrades for growth."
+msgstr "Oylik ko'rib chiqish va o'sish uchun yangilanishlar."
+
+msgid "Do you work with Instagram + Telegram together?"
+msgstr "Instagram va Telegram bilan birga ishlaysizmi?"
+
+msgid "Yes. We can manage multiple platforms under one strategy."
+msgstr "Ha. Biz bir strategiya ostida bir nechta platformalarni boshqarishimiz mumkin."
+
+msgid "Do you create photos/videos?"
+msgstr "Foto/video yaratasz?"
+
+msgid "We can support content creation depending on your plan and resources."
+msgstr "Biz rejangiz va resurslaringizga qarab kontent yaratishni qo'llab-quvvatlay olamiz."
+
+msgid "Can you match style with the website?"
+msgstr "Veb-sayt bilan uslubni moslashtirishingiz mumkinmi?"
+
+msgid "Yes — that's our advantage: brand consistency across everything."
+msgstr "Ha — bu bizning afzalligimiz: hamma narsada brend izchilligi."
+
+msgid "Want a premium content system?"
+msgstr "Premium kontent tizimini xohlaysizmi?"
+
+msgid "Tell us your niche — we'll propose a plan."
+msgstr "Bizga o'z nichingizni ayting — biz reja taklif qilamiz."
+
+# Service E-commerce
+msgid "Uzum & Yandex Market | Bakhromov Group"
+msgstr "Uzum va Yandex Market | Bakhromov Group"
+
+msgid "E-COMMERCE"
+msgstr "ELEKTRON TIJORAT"
+
+msgid "We build your marketplace system: seller setup, product cards, media, titles, descriptions, and ongoing management — so you sell professionally."
+msgstr "Biz marketplace tizimingizni quramiz: sotuvchi sozlash, mahsulot kartalari, media, sarlavhalar, tavsiflar va davomli boshqaruv — shuning uchun siz professional sotasiz."
+
+msgid "SETUP"
+msgstr "SOZLASH"
+
+msgid "Account + structure"
+msgstr "Hisob + tuzilma"
+
+msgid "CARDS"
+msgstr "KARTALAR"
+
+msgid "Premium listings"
+msgstr "Premium ro'yxatlar"
+
+msgid "ADS"
+msgstr "REKLAMALAR"
+
+msgid "Growth support"
+msgstr "O'sish yordami"
+
+msgid "A marketplace system, not \"just uploads\"."
+msgstr "Marketplace tizimi, \"faqat yuklash\" emas."
+
+msgid "Seller setup"
+msgstr "Sotuvchi sozlash"
+
+msgid "We help with account structure, categories, and readiness."
+msgstr "Biz hisob tuzilmasi, toifalar va tayyorgarlik bilan yordam beramiz."
+
+msgid "Seller profile setup"
+msgstr "Sotuvchi profili sozlash"
+
+msgid "Category structure"
+msgstr "Toifa tuzilmasi"
+
+msgid "Logistics basics preparation"
+msgstr "Logistika asoslarini tayyorlash"
+
+msgid "Product cards"
+msgstr "Mahsulot kartalari"
+
+msgid "Professional product titles, descriptions, and visuals."
+msgstr "Professional mahsulot sarlavhalari, tavsiflar va vizuallar."
+
+msgid "SEO-friendly titles"
+msgstr "SEO-ga mos sarlavhalar"
+
+msgid "Clean descriptions"
+msgstr "Toza tavsiflar"
+
+msgid "Media guidance"
+msgstr "Media yo'riqnomasi"
+
+msgid "Uploads & organization"
+msgstr "Yuklash va tashkillashtirish"
+
+msgid "We organize the catalog so it's easy to scale."
+msgstr "Biz katalogni kengaytirish oson bo'lishi uchun tashkil qilamiz."
+
+msgid "Bulk uploading support"
+msgstr "Ommaviy yuklash yordami"
+
+msgid "Attribute/variant structure"
+msgstr "Atribut/variant tuzilmasi"
+
+msgid "Clean product grouping"
+msgstr "Toza mahsulot guruhlash"
+
+msgid "We help improve results after launch."
+msgstr "Biz ishga tushirilgandan keyin natijalarni yaxshilashda yordam beramiz."
+
+msgid "Product optimization"
+msgstr "Mahsulotni optimallashtirish"
+
+msgid "Advertising recommendations"
+msgstr "Reklama tavsiyalari"
+
+msgid "Clear steps for stable marketplace sales."
+msgstr "Barqaror marketplace sotuvlari uchun aniq qadamlar."
+
+msgid "We check your product line, competitors, and pricing position."
+msgstr "Biz mahsulot qatoringiz, raqobatchilar va narx pozitsiyasini tekshiramiz."
+
+msgid "Setup"
+msgstr "Sozlash"
+
+msgid "Seller structure, categories, and readiness to upload."
+msgstr "Sotuvchi tuzilmasi, toifalar va yuklashga tayyorgarlik."
+
+msgid "Cards"
+msgstr "Kartalar"
+
+msgid "Titles, descriptions, media, and clean catalog organization."
+msgstr "Sarlavhalar, tavsiflar, media va toza katalog tashkillashtirish."
+
+msgid "Optimization and growth recommendations after launch."
+msgstr "Ishga tushirilgandan keyin optimallashtirish va o'sish tavsiyalari."
+
+msgid "Do you manage both Uzum and Yandex?"
+msgstr "Ham Uzum, ham Yandexni boshqarasizmi?"
+
+msgid "Yes, we can set up and support both marketplaces."
+msgstr "Ha, biz ikkala marketplaceni ham sozlashimiz va qo'llab-quvvatlashimiz mumkin."
+
+msgid "Do you write titles and descriptions?"
+msgstr "Sarlavhalar va tavsiflar yozasizmi?"
+
+msgid "Yes — we optimize listings for clarity and conversion."
+msgstr "Ha — biz ro'yxatlarni aniqlik va konversiya uchun optimallashtirmiz."
+
+msgid "Can you help with advertising?"
+msgstr "Reklama bilan yordam bera olasizmi?"
+
+msgid "Yes — we can recommend and support ad setup depending on your plan."
+msgstr "Ha — biz rejangizga qarab reklama sozlashni tavsiya qilishimiz va qo'llab-quvvatlashimiz mumkin."
+
+msgid "Ready to sell on marketplaces?"
+msgstr "Marketplacelarda sotishga tayyormisiz?"
+
+msgid "Tell us your product category — we'll propose a plan."
+msgstr "Bizga mahsulot toifangizni ayting — biz reja taklif qilamiz."
+
+# Service Apps
+msgid "Business Apps & Tools | Bakhromov Group"
+msgstr "Biznes ilovalar va vositalar | Bakhromov Group"
+
+msgid "APPS & TOOLS"
+msgstr "ILOVALAR VA VOSITALAR"
+
+msgid "We build custom web tools: dashboards, portals, calculators, internal systems — to automate workflow and reduce manual work."
+msgstr "Biz maxsus veb vositalarni quramiz: dashboardlar, portallar, kalkulyatorlar, ichki tizimlar — ish jarayonini avtomatlashtirish va qo'lda ishni kamaytirish uchun."
+
+msgid "AUTOMATE"
+msgstr "AVTOMATLASHTIRISH"
+
+msgid "Less manual work"
+msgstr "Kamroq qo'lda ish"
+
+msgid "Dashboards & admin"
+msgstr "Dashboardlar va admin"
+
+msgid "SCALE"
+msgstr "KENGAYTIRISH"
+
+msgid "Future-ready structure"
+msgstr "Kelajakga tayyor tuzilma"
+
+msgid "Systems built around your workflow."
+msgstr "Ish jarayoningiz atrofida qurilgan tizimlar."
+
+msgid "Requirements & UX"
+msgstr "Talablar va UX"
+
+msgid "We analyze your process and design the right tool."
+msgstr "Biz jarayoningizni tahlil qilamiz va to'g'ri vositani loyihalaymiz."
+
+msgid "Workflow mapping"
+msgstr "Ish jarayonini xaritalash"
+
+msgid "Roles & permissions"
+msgstr "Rollar va ruxsatlar"
+
+msgid "UI/UX wireframe direction"
+msgstr "UI/UX wireframe yo'nalishi"
+
+msgid "Development"
+msgstr "Ishlab chiqish"
+
+msgid "Clean backend and frontend structure for long-term use."
+msgstr "Uzoq muddatli foydalanish uchun toza backend va frontend tuzilmasi."
+
+msgid "Django apps + database"
+msgstr "Django ilovalar + ma'lumotlar bazasi"

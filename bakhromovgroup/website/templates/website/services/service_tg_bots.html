@@ -1,0 +1,138 @@
+{% extends "website/base.html" %}
+{% load static %}
+{% load i18n %}
+
+{% block title %}{% trans "Telegram Bots | Bakhromov Group" %}{% endblock %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="{% static 'website/css/service_detail.css' %}">
+{% endblock %}
+
+{% block content %}
+
+<section class="sd-hero dark">
+  <div class="container sd-hero-inner">
+
+    <div>
+      <p class="eyebrow">{% trans "TELEGRAM" %}</p>
+      <h1 class="sd-title title-underline">{% trans "Telegram Bots & Systems" %}</h1>
+      <p class="sd-sub">
+        {% trans "We build smart Telegram bots: orders, support, CRM integration, auto replies, lead capture, and structured customer flows." %}
+      </p>
+
+      <div class="about-actions">
+        <a class="btn-primary" href="{% url 'contact' %}">{% trans "Book a free consultation" %}</a>
+        <a class="btn-outline" href="{% url 'services' %}">{% trans "Back to services" %}</a>
+      </div>
+
+      <div class="sd-kpis">
+        <div class="sd-kpi"><strong>{% trans "SUPPORT" %}</strong><span>{% trans "Auto replies & flows" %}</span></div>
+        <div class="sd-kpi"><strong>{% trans "ORDERS" %}</strong><span>{% trans "Lead/order capture" %}</span></div>
+        <div class="sd-kpi"><strong>{% trans "INTEGRATE" %}</strong><span>{% trans "Connect to your system" %}</span></div>
+      </div>
+    </div>
+
+    <div class="sd-hero-media">
+      <lottie-player 
+        src="{% static 'website/animations/service-bots.json' %}" 
+        background="transparent" 
+        speed="1" 
+        style="width: 100%; height: 400px; object-fit: contain; transform: scale(1.2);" 
+        loop 
+        autoplay>
+      </lottie-player>
+    </div>
+
+  </div>
+</section>
+
+<section class="section gray">
+  <div class="container">
+    <h2 class="section-title title-underline">{% trans "What's included" %}</h2>
+    <p class="section-sub">{% trans "Bots designed like products — not messy scripts." %}</p>
+
+    <div class="sd-grid">
+      <div class="sd-block">
+        <h3 class="title-underline">{% trans "Bot structure" %}</h3>
+        <p>{% trans "Clear user flow and logic, easy for customers." %}</p>
+        <ul class="sd-list">
+          <li>{% trans "Menu + buttons" %}</li>
+          <li>{% trans "Customer journey flow" %}</li>
+          <li>{% trans "Languages if needed" %}</li>
+        </ul>
+      </div>
+
+      <div class="sd-block">
+        <h3 class="title-underline">{% trans "Orders / leads" %}</h3>
+        <p>{% trans "Collect data and send to admin/team." %}</p>
+        <ul class="sd-list">
+          <li>{% trans "Lead capture forms" %}</li>
+          <li>{% trans "Order requests" %}</li>
+          <li>{% trans "Team notifications" %}</li>
+        </ul>
+      </div>
+
+      <div class="sd-block">
+        <h3 class="title-underline">{% trans "Integrations" %}</h3>
+        <p>{% trans "Connect bot to your website/app when needed." %}</p>
+        <ul class="sd-list">
+          <li>{% trans "CRM-like logging" %}</li>
+          <li>{% trans "Database storage" %}</li>
+          <li>{% trans "Admin dashboards" %}</li>
+        </ul>
+      </div>
+
+      <div class="sd-block">
+        <h3 class="title-underline">{% trans "Support & upgrades" %}</h3>
+        <p>{% trans "We improve the bot as needs grow." %}</p>
+        <ul class="sd-list">
+          <li>{% trans "New features" %}</li>
+          <li>{% trans "Flow improvements" %}</li>
+          <li>{% trans "Maintenance" %}</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section dark sd-navy">
+  <div class="container">
+    <h2 class="section-title title-underline">{% trans "How we build bots" %}</h2>
+    <p class="section-sub sd-sub-light">{% trans "Fast, clean, and scalable." %}</p>
+
+    <div class="steps-grid">
+      <div class="glass-mini"><div class="step-num">01</div><h3 class="title-underline">{% trans "Flow" %}</h3><p>{% trans "We design the customer journey and menus." %}</p></div>
+      <div class="glass-mini"><div class="step-num">02</div><h3 class="title-underline">{% trans "Build" %}</h3><p>{% trans "Bot logic, forms, and messaging system." %}</p></div>
+      <div class="glass-mini"><div class="step-num">03</div><h3 class="title-underline">{% trans "Integrate" %}</h3><p>{% trans "Connect to database / website / tools if needed." %}</p></div>
+      <div class="glass-mini"><div class="step-num">04</div><h3 class="title-underline">{% trans "Improve" %}</h3><p>{% trans "Support and upgrades after launch." %}</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section light">
+  <div class="container">
+    <h2 class="section-title title-underline">{% trans "FAQ" %}</h2>
+    <div class="sd-faq">
+      <details><summary>{% trans "Can you build an order bot?" %}</summary><p>{% trans "Yes — order capture is one of the most common features." %}</p></details>
+      <details><summary>{% trans "Can bot data go to admin panel?" %}</summary><p>{% trans "Yes. We can store leads/orders and manage them in a dashboard." %}</p></details>
+      <details><summary>{% trans "Can you add Uzbek/Russian language?" %}</summary><p>{% trans "Yes — multi-language bots are possible." %}</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="section dark sd-navy">
+  <div class="container">
+    <div class="cta-navy">
+      <div class="cta-navy-left">
+        <h2 class="title-underline">{% trans "Want a smart Telegram system?" %}</h2>
+        <p class="sd-sub-light">{% trans "Tell us your goal — we'll propose the flow." %}</p>
+      </div>
+      <div class="cta-navy-right">
+        <a class="btn-primary" href="{% url 'contact' %}">{% trans "Contact us" %}</a>
+        <a class="btn-outline" href="{% url 'portfolio' %}">{% trans "Explore portfolio" %}</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+{% endblock %}
